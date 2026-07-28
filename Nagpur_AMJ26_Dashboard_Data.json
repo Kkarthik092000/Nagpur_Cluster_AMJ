@@ -5378,193 +5378,241 @@
       "State": "Maharashtra",
       "Revenue": 3478500.0,
       "Units": 650.0,
+      "Campaign_Count": 2186.0,
+      "Lead_Count": 3520.0,
       "AOV": 5352.0,
-      "Campaign_Leads": 2186.0,
-      "Revenue_per_CampaignLead": 1591.0
+      "LPC": 1.61,
+      "CVR": 18.47
     },
     {
       "State": "Gujarat",
       "Revenue": 310000.0,
       "Units": 49.0,
+      "Campaign_Count": 226.0,
+      "Lead_Count": 508.0,
       "AOV": 6327.0,
-      "Campaign_Leads": 226.0,
-      "Revenue_per_CampaignLead": 1372.0
+      "LPC": 2.25,
+      "CVR": 9.65
     },
     {
       "State": "Karnataka",
       "Revenue": 239000.0,
       "Units": 41.0,
+      "Campaign_Count": 169.0,
+      "Lead_Count": 342.0,
       "AOV": 5829.0,
-      "Campaign_Leads": 169.0,
-      "Revenue_per_CampaignLead": 1414.0
+      "LPC": 2.02,
+      "CVR": 11.99
     },
     {
       "State": "Delhi",
       "Revenue": 216000.0,
       "Units": 42.0,
+      "Campaign_Count": 283.0,
+      "Lead_Count": 451.0,
       "AOV": 5143.0,
-      "Campaign_Leads": 283.0,
-      "Revenue_per_CampaignLead": 763.0
+      "LPC": 1.59,
+      "CVR": 9.31
     },
     {
       "State": "Telangana",
       "Revenue": 167000.0,
       "Units": 40.0,
+      "Campaign_Count": 168.0,
+      "Lead_Count": 117.0,
       "AOV": 4175.0,
-      "Campaign_Leads": 168.0,
-      "Revenue_per_CampaignLead": 994.0
+      "LPC": 0.7,
+      "CVR": 34.19
     },
     {
       "State": "Madhya Pradesh",
       "Revenue": 117000.0,
       "Units": 23.0,
+      "Campaign_Count": 151.0,
+      "Lead_Count": 93.0,
       "AOV": 5087.0,
-      "Campaign_Leads": 151.0,
-      "Revenue_per_CampaignLead": 775.0
+      "LPC": 0.62,
+      "CVR": 24.73
     },
     {
       "State": "West Bengal",
       "Revenue": 93000.0,
       "Units": 16.0,
+      "Campaign_Count": 47.0,
+      "Lead_Count": 28.0,
       "AOV": 5812.0,
-      "Campaign_Leads": 47.0,
-      "Revenue_per_CampaignLead": 1979.0
+      "LPC": 0.6,
+      "CVR": 57.14
     },
     {
       "State": "Rajasthan",
       "Revenue": 87000.0,
       "Units": 15.0,
+      "Campaign_Count": 111.0,
+      "Lead_Count": 129.0,
       "AOV": 5800.0,
-      "Campaign_Leads": 111.0,
-      "Revenue_per_CampaignLead": 784.0
+      "LPC": 1.16,
+      "CVR": 11.63
     },
     {
       "State": "Uttar Pradesh",
       "Revenue": 79000.0,
       "Units": 18.0,
+      "Campaign_Count": 206.0,
+      "Lead_Count": 226.0,
       "AOV": 4389.0,
-      "Campaign_Leads": 206.0,
-      "Revenue_per_CampaignLead": 383.0
+      "LPC": 1.1,
+      "CVR": 7.96
     },
     {
       "State": "Tamil Nadu",
       "Revenue": 58000.0,
       "Units": 9.0,
+      "Campaign_Count": 22.0,
+      "Lead_Count": 42.0,
       "AOV": 6444.0,
-      "Campaign_Leads": 22.0,
-      "Revenue_per_CampaignLead": 2636.0
+      "LPC": 1.91,
+      "CVR": 21.43
     },
     {
       "State": "Uttarakhand",
       "Revenue": 47000.0,
       "Units": 9.0,
+      "Campaign_Count": 69.0,
+      "Lead_Count": 91.0,
       "AOV": 5222.0,
-      "Campaign_Leads": 69.0,
-      "Revenue_per_CampaignLead": 681.0
+      "LPC": 1.32,
+      "CVR": 9.89
     },
     {
       "State": "Chhattisgarh",
       "Revenue": 30000.0,
       "Units": 7.0,
+      "Campaign_Count": 33.0,
+      "Lead_Count": 76.0,
       "AOV": 4286.0,
-      "Campaign_Leads": 33.0,
-      "Revenue_per_CampaignLead": 909.0
+      "LPC": 2.3,
+      "CVR": 9.21
     },
     {
       "State": "Punjab",
       "Revenue": 29000.0,
       "Units": 5.0,
+      "Campaign_Count": 76.0,
+      "Lead_Count": 78.0,
       "AOV": 5800.0,
-      "Campaign_Leads": 76.0,
-      "Revenue_per_CampaignLead": 382.0
+      "LPC": 1.03,
+      "CVR": 6.41
     },
     {
       "State": "Haryana",
       "Revenue": 24000.0,
       "Units": 5.0,
+      "Campaign_Count": 15.0,
+      "Lead_Count": 62.0,
       "AOV": 4800.0,
-      "Campaign_Leads": 15.0,
-      "Revenue_per_CampaignLead": 1600.0
+      "LPC": 4.13,
+      "CVR": 8.06
     },
     {
       "State": "Odisha",
       "Revenue": 21000.0,
       "Units": 7.0,
+      "Campaign_Count": 19.0,
+      "Lead_Count": 111.0,
       "AOV": 3000.0,
-      "Campaign_Leads": 19.0,
-      "Revenue_per_CampaignLead": 1105.0
+      "LPC": 5.84,
+      "CVR": 6.31
     },
     {
       "State": "USA",
       "Revenue": 15000.0,
       "Units": 1.0,
+      "Campaign_Count": 0.0,
+      "Lead_Count": 0.0,
       "AOV": 15000.0,
-      "Campaign_Leads": 0.0,
-      "Revenue_per_CampaignLead": 0.0
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "State": "Jharkhand",
       "Revenue": 9000.0,
       "Units": 2.0,
+      "Campaign_Count": 13.0,
+      "Lead_Count": 41.0,
       "AOV": 4500.0,
-      "Campaign_Leads": 13.0,
-      "Revenue_per_CampaignLead": 692.0
+      "LPC": 3.15,
+      "CVR": 4.88
     },
     {
       "State": "Chandigarh",
       "Revenue": 8000.0,
       "Units": 2.0,
+      "Campaign_Count": 29.0,
+      "Lead_Count": 61.0,
       "AOV": 4000.0,
-      "Campaign_Leads": 29.0,
-      "Revenue_per_CampaignLead": 276.0
+      "LPC": 2.1,
+      "CVR": 3.28
     },
     {
       "State": "Andhra Pradesh",
       "Revenue": 7000.0,
       "Units": 2.0,
+      "Campaign_Count": 58.0,
+      "Lead_Count": 113.0,
       "AOV": 3500.0,
-      "Campaign_Leads": 58.0,
-      "Revenue_per_CampaignLead": 121.0
+      "LPC": 1.95,
+      "CVR": 1.77
     },
     {
       "State": "Assam",
       "Revenue": 5000.0,
       "Units": 1.0,
+      "Campaign_Count": 9.0,
+      "Lead_Count": 21.0,
       "AOV": 5000.0,
-      "Campaign_Leads": 9.0,
-      "Revenue_per_CampaignLead": 556.0
+      "LPC": 2.33,
+      "CVR": 4.76
     },
     {
       "State": "Goa",
       "Revenue": 0.0,
       "Units": 0.0,
+      "Campaign_Count": 7.0,
+      "Lead_Count": 13.0,
       "AOV": 0.0,
-      "Campaign_Leads": 7.0,
-      "Revenue_per_CampaignLead": 0.0
+      "LPC": 1.86,
+      "CVR": 0.0
     },
     {
       "State": "Bihar",
       "Revenue": 0.0,
       "Units": 0.0,
+      "Campaign_Count": 15.0,
+      "Lead_Count": 19.0,
       "AOV": 0.0,
-      "Campaign_Leads": 15.0,
-      "Revenue_per_CampaignLead": 0.0
+      "LPC": 1.27,
+      "CVR": 0.0
     },
     {
       "State": "Kerala",
       "Revenue": 0.0,
       "Units": 0.0,
+      "Campaign_Count": 4.0,
+      "Lead_Count": 2.0,
       "AOV": 0.0,
-      "Campaign_Leads": 4.0,
-      "Revenue_per_CampaignLead": 0.0
+      "LPC": 0.5,
+      "CVR": 0.0
     },
     {
       "State": "Himachal Pradesh",
       "Revenue": 0.0,
       "Units": 0.0,
+      "Campaign_Count": 5.0,
+      "Lead_Count": 0.0,
       "AOV": 0.0,
-      "Campaign_Leads": 5.0,
-      "Revenue_per_CampaignLead": 0.0
+      "LPC": 0.0,
+      "CVR": 0.0
     }
   ],
   "city_revenue": [
@@ -5694,309 +5742,406 @@
       "Department/Degree": "B.Tech (Bachelor of Technology)",
       "Revenue": 2188500.0,
       "Units": 403.0,
-      "Campaign_Leads": 1811.0,
-      "CVR_proxy": 22.25
+      "Campaign_Count": 1811.0,
+      "Lead_Count": 3985.0,
+      "LPC": 2.2,
+      "CVR": 10.11
     },
     {
       "Department/Degree": "BBA (Bachelor of Business Administration)",
       "Revenue": 665000.0,
       "Units": 126.0,
-      "Campaign_Leads": 594.0,
-      "CVR_proxy": 21.21
+      "Campaign_Count": 594.0,
+      "Lead_Count": 827.0,
+      "LPC": 1.39,
+      "CVR": 15.24
     },
     {
       "Department/Degree": "B.Com (Bachelor of Commerce)",
       "Revenue": 525000.0,
       "Units": 99.0,
-      "Campaign_Leads": 443.0,
-      "CVR_proxy": 22.35
+      "Campaign_Count": 443.0,
+      "Lead_Count": 1077.0,
+      "LPC": 2.43,
+      "CVR": 9.19
     },
     {
       "Department/Degree": "B.A (Bachelor of Arts)",
       "Revenue": 439000.0,
       "Units": 79.0,
-      "Campaign_Leads": 391.0,
-      "CVR_proxy": 20.2
+      "Campaign_Count": 391.0,
+      "Lead_Count": 623.0,
+      "LPC": 1.59,
+      "CVR": 12.68
     },
     {
       "Department/Degree": "B.Sc (Bachelor of Science)",
       "Revenue": 388000.0,
       "Units": 79.0,
-      "Campaign_Leads": 264.0,
-      "CVR_proxy": 29.92
+      "Campaign_Count": 264.0,
+      "Lead_Count": 637.0,
+      "LPC": 2.41,
+      "CVR": 12.4
     },
     {
       "Department/Degree": "BCA(Bachelor of Computer Application)",
       "Revenue": 286000.0,
       "Units": 59.0,
-      "Campaign_Leads": 167.0,
-      "CVR_proxy": 35.33
+      "Campaign_Count": 167.0,
+      "Lead_Count": 549.0,
+      "LPC": 3.29,
+      "CVR": 10.75
     },
     {
       "Department/Degree": "12th",
       "Revenue": 171000.0,
       "Units": 29.0,
-      "Campaign_Leads": 70.0,
-      "CVR_proxy": 41.43
+      "Campaign_Count": 70.0,
+      "Lead_Count": 135.0,
+      "LPC": 1.93,
+      "CVR": 21.48
     },
     {
       "Department/Degree": "BMS (Bachelor of Management Studies)",
       "Revenue": 87000.0,
       "Units": 15.0,
-      "Campaign_Leads": 55.0,
-      "CVR_proxy": 27.27
+      "Campaign_Count": 55.0,
+      "Lead_Count": 107.0,
+      "LPC": 1.95,
+      "CVR": 14.02
     },
     {
       "Department/Degree": "B.Com (Hons) (Bachelor of Commerce Honors)",
       "Revenue": 54000.0,
       "Units": 11.0,
-      "Campaign_Leads": 23.0,
-      "CVR_proxy": 47.83
-    },
-    {
-      "Department/Degree": "BFA (Bachelor of Fine Arts)",
-      "Revenue": 30000.0,
-      "Units": 6.0,
-      "Campaign_Leads": 7.0,
-      "CVR_proxy": 85.71
+      "Campaign_Count": 23.0,
+      "Lead_Count": 47.0,
+      "LPC": 2.04,
+      "CVR": 23.4
     },
     {
       "Department/Degree": "M.A (Master of Arts)",
       "Revenue": 30000.0,
       "Units": 5.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 500.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "BFA (Bachelor of Fine Arts)",
+      "Revenue": 30000.0,
+      "Units": 6.0,
+      "Campaign_Count": 7.0,
+      "Lead_Count": 3.0,
+      "LPC": 0.43,
+      "CVR": 200.0
     },
     {
       "Department/Degree": "School",
       "Revenue": 23000.0,
       "Units": 3.0,
-      "Campaign_Leads": 0.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 0.0,
+      "Lead_Count": 88.0,
+      "LPC": 0.0,
+      "CVR": 3.41
     },
     {
       "Department/Degree": "MBA (Master of Business Administration)",
       "Revenue": 19000.0,
       "Units": 3.0,
-      "Campaign_Leads": 25.0,
-      "CVR_proxy": 12.0
+      "Campaign_Count": 25.0,
+      "Lead_Count": 92.0,
+      "LPC": 3.68,
+      "CVR": 3.26
     },
     {
       "Department/Degree": "Commerce",
       "Revenue": 17000.0,
       "Units": 3.0,
-      "Campaign_Leads": 5.0,
-      "CVR_proxy": 60.0
+      "Campaign_Count": 5.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "BFA (bachelor of finance and accounting)",
       "Revenue": 17000.0,
       "Units": 3.0,
-      "Campaign_Leads": 16.0,
-      "CVR_proxy": 18.75
+      "Campaign_Count": 16.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "Sports Managment",
       "Revenue": 12000.0,
       "Units": 2.0,
-      "Campaign_Leads": 0.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "B.Arch (Bachelor of Architecture)",
-      "Revenue": 11000.0,
-      "Units": 2.0,
-      "Campaign_Leads": 12.0,
-      "CVR_proxy": 16.67
+      "Campaign_Count": 0.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "B.E (Bachelor of Engineering)",
       "Revenue": 11000.0,
       "Units": 3.0,
-      "Campaign_Leads": 19.0,
-      "CVR_proxy": 15.79
+      "Campaign_Count": 19.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
-      "Department/Degree": "B.Des (Bachelor of Design)",
-      "Revenue": 10000.0,
+      "Department/Degree": "B.Arch (Bachelor of Architecture)",
+      "Revenue": 11000.0,
       "Units": 2.0,
-      "Campaign_Leads": 17.0,
-      "CVR_proxy": 11.76
+      "Campaign_Count": 12.0,
+      "Lead_Count": 22.0,
+      "LPC": 1.83,
+      "CVR": 9.09
     },
     {
       "Department/Degree": "11th",
       "Revenue": 10000.0,
       "Units": 2.0,
-      "Campaign_Leads": 46.0,
-      "CVR_proxy": 4.35
+      "Campaign_Count": 46.0,
+      "Lead_Count": 17.0,
+      "LPC": 0.37,
+      "CVR": 11.76
     },
     {
-      "Department/Degree": "BHM (Bachelor of Hotel Management)",
+      "Department/Degree": "B.Des (Bachelor of Design)",
       "Revenue": 10000.0,
       "Units": 2.0,
-      "Campaign_Leads": 2.0,
-      "CVR_proxy": 100.0
+      "Campaign_Count": 17.0,
+      "Lead_Count": 92.0,
+      "LPC": 5.41,
+      "CVR": 2.17
     },
     {
       "Department/Degree": "B.Pharm (Bachelor of Pharmacy)",
       "Revenue": 10000.0,
       "Units": 2.0,
-      "Campaign_Leads": 10.0,
-      "CVR_proxy": 20.0
+      "Campaign_Count": 10.0,
+      "Lead_Count": 22.0,
+      "LPC": 2.2,
+      "CVR": 9.09
+    },
+    {
+      "Department/Degree": "BHM (Bachelor of Hotel Management)",
+      "Revenue": 10000.0,
+      "Units": 2.0,
+      "Campaign_Count": 2.0,
+      "Lead_Count": 2.0,
+      "LPC": 1.0,
+      "CVR": 100.0
     },
     {
       "Department/Degree": "Science",
       "Revenue": 7000.0,
       "Units": 2.0,
-      "Campaign_Leads": 5.0,
-      "CVR_proxy": 40.0
+      "Campaign_Count": 5.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "BBA-LLB",
       "Revenue": 6000.0,
       "Units": 1.0,
-      "Campaign_Leads": 0.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 0.0,
+      "Lead_Count": 10.0,
+      "LPC": 0.0,
+      "CVR": 10.0
     },
     {
       "Department/Degree": "Arts",
       "Revenue": 5000.0,
       "Units": 1.0,
-      "Campaign_Leads": 0.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 0.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "M.Pharm (Master of Pharmacy)",
       "Revenue": 5000.0,
       "Units": 1.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 100.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "MCA (Master of Computer Applications)",
       "Revenue": 3000.0,
       "Units": 1.0,
-      "Campaign_Leads": 2.0,
-      "CVR_proxy": 50.0
-    },
-    {
-      "Department/Degree": "2nd Year",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 2.0,
+      "Lead_Count": 23.0,
+      "LPC": 11.5,
+      "CVR": 4.35
     },
     {
       "Department/Degree": "B.SC Agriculture",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 5.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 5.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
-      "Department/Degree": "BSC Finance",
+      "Department/Degree": "2nd Year",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "Bcs",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "BBM (Bachelor of Business Management)",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 7.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "BAMS (Bachelor of Ayurvedic Medicine and Surgery)",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "B.Sc (Visual Communication)",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 3.0,
-      "CVR_proxy": 0.0
-    },
-    {
-      "Department/Degree": "BNYS (Bachelor of Naturopathy and Yogic Sciences)",
-      "Revenue": 0.0,
-      "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "Commerce, Science, Arts",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
-      "Department/Degree": "M.Sc (Master of Science)",
+      "Department/Degree": "Bcs",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
-      "Department/Degree": "Diploma",
+      "Department/Degree": "BSC Finance",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
-      "Department/Degree": "Junior College(2nd Year)",
+      "Department/Degree": "BNYS (Bachelor of Naturopathy and Yogic Sciences)",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 4.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "BAMS (Bachelor of Ayurvedic Medicine and Surgery)",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "B.Sc (Visual Communication)",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 3.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "BBM (Bachelor of Business Management)",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 7.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "LLB (Bachelor of Laws)",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "M.Sc (Master of Science)",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "Diploma",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "Junior College(2nd Year)",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 4.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "SCIENCE",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 2.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 2.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "Polytechnic",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
+    },
+    {
+      "Department/Degree": "Unclassified",
+      "Revenue": 0.0,
+      "Units": 0.0,
+      "Campaign_Count": 0.0,
+      "Lead_Count": 5345.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "bachelors of arts economics honours",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     },
     {
       "Department/Degree": "shwetasahu35740@gmail.com",
       "Revenue": 0.0,
       "Units": 0.0,
-      "Campaign_Leads": 1.0,
-      "CVR_proxy": 0.0
+      "Campaign_Count": 1.0,
+      "Lead_Count": 0.0,
+      "LPC": 0.0,
+      "CVR": 0.0
     }
   ],
   "course_revenue": [
@@ -6089,551 +6234,636 @@
     {
       "DisplayName": "Gh Raisoni Engineering And Management",
       "State": "Maharashtra",
-      "Campaign_Leads": 117.0,
+      "Campaign_Count": 117.0,
+      "Lead_Count": 43.0,
       "Units": 56.0,
       "Revenue": 282000.0,
-      "CVR_pct": 47.86
+      "CVR_pct": 130.23
     },
     {
       "DisplayName": "Yeshwantrao Chavan College Of Engineering Nagpur",
       "State": "Maharashtra",
-      "Campaign_Leads": 50.0,
+      "Campaign_Count": 50.0,
+      "Lead_Count": 263.0,
       "Units": 39.0,
       "Revenue": 239000.0,
-      "CVR_pct": 78.0
+      "CVR_pct": 14.83
     },
     {
       "DisplayName": "Indira University",
       "State": "Maharashtra",
-      "Campaign_Leads": 41.0,
+      "Campaign_Count": 41.0,
+      "Lead_Count": 170.0,
       "Units": 44.0,
       "Revenue": 222000.0,
-      "CVR_pct": 107.32
+      "CVR_pct": 25.88
     },
     {
       "DisplayName": "Parul University",
       "State": "Gujarat",
-      "Campaign_Leads": 52.0,
+      "Campaign_Count": 52.0,
+      "Lead_Count": 145.0,
       "Units": 23.0,
       "Revenue": 130000.0,
-      "CVR_pct": 44.23
+      "CVR_pct": 15.86
     },
     {
       "DisplayName": "Karnavati University",
       "State": "Gujarat",
-      "Campaign_Leads": 38.0,
+      "Campaign_Count": 38.0,
+      "Lead_Count": 127.0,
       "Units": 16.0,
       "Revenue": 122000.0,
-      "CVR_pct": 42.11
+      "CVR_pct": 12.6
     },
     {
       "DisplayName": "Dg Ruparel College",
       "State": "Maharashtra",
-      "Campaign_Leads": 44.0,
+      "Campaign_Count": 44.0,
+      "Lead_Count": 84.0,
       "Units": 24.0,
       "Revenue": 116000.0,
-      "CVR_pct": 54.55
+      "CVR_pct": 28.57
     },
     {
       "DisplayName": "Mit Art Design And Technology University",
       "State": "Maharashtra",
-      "Campaign_Leads": 21.0,
+      "Campaign_Count": 21.0,
+      "Lead_Count": 4.0,
       "Units": 18.0,
       "Revenue": 114000.0,
-      "CVR_pct": 85.71
+      "CVR_pct": 450.0
     },
     {
       "DisplayName": "Bharti Vidyapeeth College Of Engineering",
       "State": "Maharashtra",
-      "Campaign_Leads": 24.0,
+      "Campaign_Count": 24.0,
+      "Lead_Count": 48.0,
       "Units": 22.0,
       "Revenue": 109000.0,
-      "CVR_pct": 91.67
+      "CVR_pct": 45.83
     },
     {
       "DisplayName": "Vivekanand Education Society",
       "State": "Maharashtra",
-      "Campaign_Leads": 33.0,
+      "Campaign_Count": 33.0,
+      "Lead_Count": 14.0,
       "Units": 19.0,
       "Revenue": 108000.0,
-      "CVR_pct": 57.58
+      "CVR_pct": 135.71
     },
     {
       "DisplayName": "G H Raisoni College Of Engineering",
       "State": "Maharashtra",
-      "Campaign_Leads": 45.0,
+      "Campaign_Count": 45.0,
+      "Lead_Count": 74.0,
       "Units": 19.0,
       "Revenue": 87000.0,
-      "CVR_pct": 42.22
+      "CVR_pct": 25.68
     },
     {
       "DisplayName": "Shri Ramdeobaba College Of Engineering And Management Nagpur",
       "State": "Maharashtra",
-      "Campaign_Leads": 38.0,
+      "Campaign_Count": 38.0,
+      "Lead_Count": 6.0,
       "Units": 17.0,
       "Revenue": 83000.0,
-      "CVR_pct": 44.74
+      "CVR_pct": 283.33
     },
     {
       "DisplayName": "Ferguson College Pune",
       "State": "Maharashtra",
-      "Campaign_Leads": 61.0,
+      "Campaign_Count": 61.0,
+      "Lead_Count": 41.0,
       "Units": 14.0,
       "Revenue": 82000.0,
-      "CVR_pct": 22.95
+      "CVR_pct": 34.15
     },
     {
       "DisplayName": "Kj Somaiya College Of Arts And Commerce",
       "State": "Maharashtra",
-      "Campaign_Leads": 62.0,
+      "Campaign_Count": 62.0,
+      "Lead_Count": 26.0,
       "Units": 13.0,
       "Revenue": 81000.0,
-      "CVR_pct": 20.97
+      "CVR_pct": 50.0
     },
     {
       "DisplayName": "Maharashtra Institute Of Technology",
       "State": "Maharashtra",
-      "Campaign_Leads": 21.0,
+      "Campaign_Count": 21.0,
+      "Lead_Count": 22.0,
       "Units": 16.0,
       "Revenue": 79000.0,
-      "CVR_pct": 76.19
+      "CVR_pct": 72.73
     },
     {
       "DisplayName": "Ramnarain Ruia Autonomous College Mumbai",
       "State": "Maharashtra",
-      "Campaign_Leads": 21.0,
+      "Campaign_Count": 21.0,
+      "Lead_Count": 17.0,
       "Units": 13.0,
       "Revenue": 77000.0,
-      "CVR_pct": 61.9
+      "CVR_pct": 76.47
     },
     {
       "DisplayName": "Brihan Maharashtra College Of Commerce",
       "State": "Maharashtra",
-      "Campaign_Leads": 22.0,
+      "Campaign_Count": 22.0,
+      "Lead_Count": 29.0,
       "Units": 13.0,
       "Revenue": 75000.0,
-      "CVR_pct": 59.09
+      "CVR_pct": 44.83
     },
     {
       "DisplayName": "St. Francis Institute of Technology",
       "State": "Maharashtra",
-      "Campaign_Leads": 9.0,
+      "Campaign_Count": 9.0,
+      "Lead_Count": 121.0,
       "Units": 15.0,
       "Revenue": 74000.0,
-      "CVR_pct": 166.67
+      "CVR_pct": 12.4
     },
     {
       "DisplayName": "Jyoti Nivas College",
       "State": "Karnataka",
-      "Campaign_Leads": 14.0,
+      "Campaign_Count": 14.0,
+      "Lead_Count": 34.0,
       "Units": 14.0,
       "Revenue": 69000.0,
-      "CVR_pct": 100.0
+      "CVR_pct": 41.18
     },
     {
       "DisplayName": "Sathaye College",
       "State": "Maharashtra",
-      "Campaign_Leads": 25.0,
+      "Campaign_Count": 25.0,
+      "Lead_Count": 74.0,
       "Units": 13.0,
       "Revenue": 64000.0,
-      "CVR_pct": 52.0
+      "CVR_pct": 17.57
     },
     {
       "DisplayName": "St Xavier's College",
       "State": "West Bengal",
-      "Campaign_Leads": 57.0,
+      "Campaign_Count": 57.0,
+      "Lead_Count": 16.0,
       "Units": 11.0,
       "Revenue": 63000.0,
-      "CVR_pct": 19.3
+      "CVR_pct": 68.75
     },
     {
       "DisplayName": "Dr Dy Patil College Of Engineering And Technology Kohlapur",
       "State": "Maharashtra",
-      "Campaign_Leads": 24.0,
+      "Campaign_Count": 24.0,
+      "Lead_Count": 41.0,
       "Units": 12.0,
       "Revenue": 60000.0,
-      "CVR_pct": 50.0
+      "CVR_pct": 29.27
     },
     {
       "DisplayName": "Wainganga College Of Engineering And Management",
       "State": "Maharashtra",
-      "Campaign_Leads": 12.0,
+      "Campaign_Count": 12.0,
+      "Lead_Count": 115.0,
       "Units": 10.0,
       "Revenue": 55000.0,
-      "CVR_pct": 83.33
+      "CVR_pct": 8.7
     },
     {
       "DisplayName": "Ips Academy",
       "State": "Madhya Pradesh",
-      "Campaign_Leads": 38.0,
+      "Campaign_Count": 38.0,
+      "Lead_Count": 1.0,
       "Units": 12.0,
       "Revenue": 54000.0,
-      "CVR_pct": 31.58
+      "CVR_pct": 1200.0
     },
     {
       "DisplayName": "Jain University",
       "State": "Tamil Nadu",
-      "Campaign_Leads": 27.0,
+      "Campaign_Count": 27.0,
+      "Lead_Count": 77.0,
       "Units": 8.0,
       "Revenue": 53000.0,
-      "CVR_pct": 29.63
+      "CVR_pct": 10.39
     },
     {
       "DisplayName": "Dev Bhoomi Uttarakhand University",
       "State": "Maharashtra",
-      "Campaign_Leads": 22.0,
+      "Campaign_Count": 22.0,
+      "Lead_Count": 30.0,
       "Units": 9.0,
       "Revenue": 52000.0,
-      "CVR_pct": 40.91
+      "CVR_pct": 30.0
     },
     {
       "DisplayName": "Bennett University",
       "State": "Delhi",
-      "Campaign_Leads": 12.0,
+      "Campaign_Count": 12.0,
+      "Lead_Count": 52.0,
       "Units": 11.0,
       "Revenue": 51000.0,
-      "CVR_pct": 91.67
+      "CVR_pct": 21.15
     },
     {
       "DisplayName": "Symbiosis College Of Arts And Commerce",
       "State": "Maharashtra",
-      "Campaign_Leads": 21.0,
+      "Campaign_Count": 21.0,
+      "Lead_Count": 44.0,
       "Units": 8.0,
       "Revenue": 47000.0,
-      "CVR_pct": 38.1
+      "CVR_pct": 18.18
     },
     {
       "DisplayName": "Christ University",
       "State": "Karnataka",
-      "Campaign_Leads": 27.0,
+      "Campaign_Count": 27.0,
+      "Lead_Count": 90.0,
       "Units": 7.0,
       "Revenue": 43000.0,
-      "CVR_pct": 25.93
+      "CVR_pct": 7.78
     },
     {
       "DisplayName": "Dr Dy Patil University",
       "State": "Maharashtra",
-      "Campaign_Leads": 35.0,
-      "Units": 7.0,
-      "Revenue": 41000.0,
-      "CVR_pct": 20.0
-    },
-    {
-      "DisplayName": "Loreto College Kolkata",
-      "State": "West Bengal",
-      "Campaign_Leads": 6.0,
+      "Campaign_Count": 35.0,
+      "Lead_Count": 6.0,
       "Units": 7.0,
       "Revenue": 41000.0,
       "CVR_pct": 116.67
     },
     {
+      "DisplayName": "Loreto College Kolkata",
+      "State": "West Bengal",
+      "Campaign_Count": 6.0,
+      "Lead_Count": 4.0,
+      "Units": 7.0,
+      "Revenue": 41000.0,
+      "CVR_pct": 175.0
+    },
+    {
       "DisplayName": "Ra Podar College Of Commerce And Economics",
       "State": "Maharashtra",
-      "Campaign_Leads": 15.0,
+      "Campaign_Count": 15.0,
+      "Lead_Count": 56.0,
       "Units": 8.0,
       "Revenue": 40000.0,
-      "CVR_pct": 53.33
+      "CVR_pct": 14.29
     },
     {
       "DisplayName": "Priyadarshini College Of Engineering",
       "State": "Maharashtra",
-      "Campaign_Leads": 25.0,
+      "Campaign_Count": 25.0,
+      "Lead_Count": 90.0,
       "Units": 9.0,
       "Revenue": 38000.0,
-      "CVR_pct": 36.0
+      "CVR_pct": 10.0
     },
     {
       "DisplayName": "Gargi College",
       "State": "Delhi",
-      "Campaign_Leads": 32.0,
+      "Campaign_Count": 32.0,
+      "Lead_Count": 62.0,
       "Units": 6.0,
       "Revenue": 37000.0,
-      "CVR_pct": 18.75
+      "CVR_pct": 9.68
     },
     {
       "DisplayName": "Sk Somaiya College Mumbai",
       "State": "Maharashtra",
-      "Campaign_Leads": 40.0,
+      "Campaign_Count": 40.0,
+      "Lead_Count": 1.0,
       "Units": 6.0,
       "Revenue": 37000.0,
-      "CVR_pct": 15.0
+      "CVR_pct": 600.0
     },
     {
       "DisplayName": "Model Engineering College",
       "State": "Maharashtra",
-      "Campaign_Leads": 9.0,
+      "Campaign_Count": 9.0,
+      "Lead_Count": 4.0,
       "Units": 7.0,
       "Revenue": 37000.0,
-      "CVR_pct": 77.78
+      "CVR_pct": 175.0
     },
     {
       "DisplayName": "Des Pune University",
       "State": "Maharashtra",
-      "Campaign_Leads": 3.0,
+      "Campaign_Count": 3.0,
+      "Lead_Count": 17.0,
       "Units": 6.0,
       "Revenue": 35000.0,
-      "CVR_pct": 200.0
+      "CVR_pct": 35.29
     },
     {
       "DisplayName": "Sr University Warangal",
       "State": "Karnataka",
-      "Campaign_Leads": 14.0,
+      "Campaign_Count": 14.0,
+      "Lead_Count": 0.0,
       "Units": 7.0,
       "Revenue": 35000.0,
-      "CVR_pct": 50.0
+      "CVR_pct": 0.0
     },
     {
       "DisplayName": "Mata Sundri College For Women",
       "State": "Delhi",
-      "Campaign_Leads": 33.0,
+      "Campaign_Count": 33.0,
+      "Lead_Count": 48.0,
       "Units": 7.0,
       "Revenue": 32000.0,
-      "CVR_pct": 21.21
+      "CVR_pct": 14.58
     },
     {
       "DisplayName": "Narsee Monjee College Of Commerce And Economics",
       "State": "Maharashtra",
-      "Campaign_Leads": 55.0,
+      "Campaign_Count": 55.0,
+      "Lead_Count": 83.0,
       "Units": 5.0,
       "Revenue": 32000.0,
-      "CVR_pct": 9.09
+      "CVR_pct": 6.02
     },
     {
       "DisplayName": "Asd Government Degree College For Women",
       "State": "Telangana",
-      "Campaign_Leads": 10.0,
+      "Campaign_Count": 10.0,
+      "Lead_Count": 0.0,
       "Units": 10.0,
       "Revenue": 30000.0,
-      "CVR_pct": 100.0
+      "CVR_pct": 0.0
     }
   ],
   "untapped_colleges": [
     {
       "DisplayName": "St Andrew College",
-      "Campaign_Leads": 32.0
+      "Campaign_Count": 32.0,
+      "Lead_Count": 7.0
     },
     {
       "DisplayName": "Deccan Education Society's Fergusson College",
-      "Campaign_Leads": 30.0
+      "Campaign_Count": 30.0,
+      "Lead_Count": 0.0
     },
     {
       "DisplayName": "Woxsen University",
-      "Campaign_Leads": 24.0
+      "Campaign_Count": 24.0,
+      "Lead_Count": 38.0
     },
     {
       "DisplayName": "Madhav Institute Of Technology And Science Gwalior",
-      "Campaign_Leads": 22.0
+      "Campaign_Count": 22.0,
+      "Lead_Count": 16.0
     },
     {
       "DisplayName": "Lovely Professional University",
-      "Campaign_Leads": 19.0
+      "Campaign_Count": 19.0,
+      "Lead_Count": 26.0
     },
     {
       "DisplayName": "Parul Institute Of Engineering And Technology",
-      "Campaign_Leads": 18.0
+      "Campaign_Count": 18.0,
+      "Lead_Count": 15.0
     },
     {
       "DisplayName": "Walchand College of Engineering",
-      "Campaign_Leads": 17.0
+      "Campaign_Count": 17.0,
+      "Lead_Count": 61.0
     },
     {
       "DisplayName": "Kiet Group Of Institutes Ghaziabad",
-      "Campaign_Leads": 16.0
-    },
-    {
-      "DisplayName": "Pillai College Of Arts Commerce And Science",
-      "Campaign_Leads": 15.0
-    },
-    {
-      "DisplayName": "Atlas Skilltech University",
-      "Campaign_Leads": 15.0
+      "Campaign_Count": 16.0,
+      "Lead_Count": 1.0
     },
     {
       "DisplayName": "Banaras Hindu University",
-      "Campaign_Leads": 15.0
+      "Campaign_Count": 15.0,
+      "Lead_Count": 1.0
+    },
+    {
+      "DisplayName": "Atlas Skilltech University",
+      "Campaign_Count": 15.0,
+      "Lead_Count": 31.0
+    },
+    {
+      "DisplayName": "Pillai College Of Arts Commerce And Science",
+      "Campaign_Count": 15.0,
+      "Lead_Count": 6.0
     },
     {
       "DisplayName": "Birla Institute Of Technology",
-      "Campaign_Leads": 14.0
+      "Campaign_Count": 14.0,
+      "Lead_Count": 13.0
     },
     {
       "DisplayName": "Chandigarh University Up Campus",
-      "Campaign_Leads": 13.0
-    },
-    {
-      "DisplayName": "Jaypee University",
-      "Campaign_Leads": 13.0
+      "Campaign_Count": 13.0,
+      "Lead_Count": 1.0
     },
     {
       "DisplayName": "RTU",
-      "Campaign_Leads": 13.0
+      "Campaign_Count": 13.0,
+      "Lead_Count": 0.0
     },
     {
       "DisplayName": "Panjab University",
-      "Campaign_Leads": 13.0
+      "Campaign_Count": 13.0,
+      "Lead_Count": 9.0
     },
     {
-      "DisplayName": "Bhoj reddy Engineering college for women",
-      "Campaign_Leads": 12.0
-    },
-    {
-      "DisplayName": "Poornima University Jaipur",
-      "Campaign_Leads": 12.0
+      "DisplayName": "Jaypee University",
+      "Campaign_Count": 13.0,
+      "Lead_Count": 0.0
     },
     {
       "DisplayName": "The Bhopal School Of Social Sciences",
-      "Campaign_Leads": 12.0
+      "Campaign_Count": 12.0,
+      "Lead_Count": 0.0
     },
     {
       "DisplayName": "Uttaranchal University",
-      "Campaign_Leads": 12.0
+      "Campaign_Count": 12.0,
+      "Lead_Count": 4.0
+    },
+    {
+      "DisplayName": "Poornima University Jaipur",
+      "Campaign_Count": 12.0,
+      "Lead_Count": 2.0
+    },
+    {
+      "DisplayName": "Bhoj reddy Engineering college for women",
+      "Campaign_Count": 12.0,
+      "Lead_Count": 27.0
     },
     {
       "DisplayName": "Galgotias University",
-      "Campaign_Leads": 10.0
-    },
-    {
-      "DisplayName": "Manipal University",
-      "Campaign_Leads": 10.0
-    },
-    {
-      "DisplayName": "Pallavi Engineering College",
-      "Campaign_Leads": 10.0
-    },
-    {
-      "DisplayName": "Acropolis institute of technology and research",
-      "Campaign_Leads": 10.0
+      "Campaign_Count": 10.0,
+      "Lead_Count": 5.0
     },
     {
       "DisplayName": "Smt. D. R. Junior college",
-      "Campaign_Leads": 10.0
-    },
-    {
-      "DisplayName": "Aditya University",
-      "Campaign_Leads": 10.0
+      "Campaign_Count": 10.0,
+      "Lead_Count": 1.0
     },
     {
       "DisplayName": "Manav Rachna International Institute Of Research And Studies",
-      "Campaign_Leads": 10.0
+      "Campaign_Count": 10.0,
+      "Lead_Count": 6.0
     },
     {
-      "DisplayName": "Maharaja Agrasen Institute Of Management Studies",
-      "Campaign_Leads": 9.0
+      "DisplayName": "Manipal University",
+      "Campaign_Count": 10.0,
+      "Lead_Count": 1.0
+    },
+    {
+      "DisplayName": "Aditya University",
+      "Campaign_Count": 10.0,
+      "Lead_Count": 70.0
+    },
+    {
+      "DisplayName": "Pallavi Engineering College",
+      "Campaign_Count": 10.0,
+      "Lead_Count": 18.0
+    },
+    {
+      "DisplayName": "Acropolis institute of technology and research",
+      "Campaign_Count": 10.0,
+      "Lead_Count": 10.0
     },
     {
       "DisplayName": "Shri Vishnu Engineering College For Women",
-      "Campaign_Leads": 9.0
+      "Campaign_Count": 9.0,
+      "Lead_Count": 0.0
     },
     {
       "DisplayName": "Iilm University Greater Noida",
-      "Campaign_Leads": 9.0
+      "Campaign_Count": 9.0,
+      "Lead_Count": 4.0
+    },
+    {
+      "DisplayName": "Itm Gwalior",
+      "Campaign_Count": 9.0,
+      "Lead_Count": 3.0
     }
   ],
   "weak_colleges": [
     {
-      "DisplayName": "Jai Hind College",
-      "Campaign_Leads": 33.0,
+      "DisplayName": "Indraprastha College For Women",
+      "Campaign_Count": 20.0,
+      "Lead_Count": 36.0,
       "Units": 1.0,
       "Revenue": 6000.0,
-      "CVR_pct": 3.03
+      "CVR_pct": 2.78
     },
     {
-      "DisplayName": "Gls University",
-      "Campaign_Leads": 23.0,
-      "Units": 1.0,
-      "Revenue": 7000.0,
-      "CVR_pct": 4.35
+      "DisplayName": "Xavier Institute Of Engineering Mahim",
+      "Campaign_Count": 18.0,
+      "Lead_Count": 85.0,
+      "Units": 3.0,
+      "Revenue": 17000.0,
+      "CVR_pct": 3.53
+    },
+    {
+      "DisplayName": "Sanjay Ghodawat University",
+      "Campaign_Count": 13.0,
+      "Lead_Count": 49.0,
+      "Units": 2.0,
+      "Revenue": 10000.0,
+      "CVR_pct": 4.08
     },
     {
       "DisplayName": "Daulat Ram College",
-      "Campaign_Leads": 44.0,
+      "Campaign_Count": 44.0,
+      "Lead_Count": 47.0,
       "Units": 2.0,
       "Revenue": 8000.0,
-      "CVR_pct": 4.55
-    },
-    {
-      "DisplayName": "Indraprastha College For Women",
-      "Campaign_Leads": 20.0,
-      "Units": 1.0,
-      "Revenue": 6000.0,
-      "CVR_pct": 5.0
-    },
-    {
-      "DisplayName": "Aditya Engineering College",
-      "Campaign_Leads": 18.0,
-      "Units": 1.0,
-      "Revenue": 3000.0,
-      "CVR_pct": 5.56
-    },
-    {
-      "DisplayName": "Pandit Deendayal Energy University Gandhinagar",
-      "Campaign_Leads": 18.0,
-      "Units": 1.0,
-      "Revenue": 7000.0,
-      "CVR_pct": 5.56
-    },
-    {
-      "DisplayName": "Aditya Degree College",
-      "Campaign_Leads": 16.0,
-      "Units": 1.0,
-      "Revenue": 5000.0,
-      "CVR_pct": 6.25
-    },
-    {
-      "DisplayName": "Vivekananda Institute Of Professional Studies",
-      "Campaign_Leads": 16.0,
-      "Units": 1.0,
-      "Revenue": 5000.0,
-      "CVR_pct": 6.25
-    },
-    {
-      "DisplayName": "Gujarat University",
-      "Campaign_Leads": 15.0,
-      "Units": 1.0,
-      "Revenue": 6000.0,
-      "CVR_pct": 6.67
-    },
-    {
-      "DisplayName": "Delhi University",
-      "Campaign_Leads": 14.0,
-      "Units": 1.0,
-      "Revenue": 5000.0,
-      "CVR_pct": 7.14
+      "CVR_pct": 4.26
     },
     {
       "DisplayName": "Ms Ramaiah College Of Arts Science And Commerce",
-      "Campaign_Leads": 14.0,
+      "Campaign_Count": 14.0,
+      "Lead_Count": 23.0,
       "Units": 1.0,
       "Revenue": 6000.0,
-      "CVR_pct": 7.14
+      "CVR_pct": 4.35
     },
     {
-      "DisplayName": "Bunts Sangha\u2019S Sm Shetty College Of Science Commerce And Management Studies Powai",
-      "Campaign_Leads": 14.0,
-      "Units": 1.0,
-      "Revenue": 5000.0,
-      "CVR_pct": 7.14
+      "DisplayName": "Birla Global University",
+      "Campaign_Count": 12.0,
+      "Lead_Count": 108.0,
+      "Units": 5.0,
+      "Revenue": 15000.0,
+      "CVR_pct": 4.63
     },
     {
-      "DisplayName": "Shivaji University",
-      "Campaign_Leads": 14.0,
-      "Units": 1.0,
-      "Revenue": 3000.0,
-      "CVR_pct": 7.14
+      "DisplayName": "Jd College Of Engineering And Management",
+      "Campaign_Count": 10.0,
+      "Lead_Count": 85.0,
+      "Units": 4.0,
+      "Revenue": 15500.0,
+      "CVR_pct": 4.71
     },
     {
-      "DisplayName": "Jk Lakshmipat University Jaipur",
-      "Campaign_Leads": 13.0,
-      "Units": 1.0,
-      "Revenue": 5000.0,
-      "CVR_pct": 7.69
+      "DisplayName": "Dit University",
+      "Campaign_Count": 16.0,
+      "Lead_Count": 41.0,
+      "Units": 2.0,
+      "Revenue": 10000.0,
+      "CVR_pct": 4.88
     },
     {
-      "DisplayName": "Devi Ahilya Vishwavidyalaya",
-      "Campaign_Leads": 13.0,
+      "DisplayName": "Gls University",
+      "Campaign_Count": 23.0,
+      "Lead_Count": 20.0,
       "Units": 1.0,
-      "Revenue": 4000.0,
-      "CVR_pct": 7.69
+      "Revenue": 7000.0,
+      "CVR_pct": 5.0
+    },
+    {
+      "DisplayName": "Narsee Monjee College Of Commerce And Economics",
+      "Campaign_Count": 55.0,
+      "Lead_Count": 83.0,
+      "Units": 5.0,
+      "Revenue": 32000.0,
+      "CVR_pct": 6.02
+    },
+    {
+      "DisplayName": "Jai Hind College",
+      "Campaign_Count": 33.0,
+      "Lead_Count": 16.0,
+      "Units": 1.0,
+      "Revenue": 6000.0,
+      "CVR_pct": 6.25
+    },
+    {
+      "DisplayName": "Cummins College Of Engineering For Women",
+      "Campaign_Count": 11.0,
+      "Lead_Count": 30.0,
+      "Units": 2.0,
+      "Revenue": 10000.0,
+      "CVR_pct": 6.67
+    },
+    {
+      "DisplayName": "Noida International University",
+      "Campaign_Count": 21.0,
+      "Lead_Count": 41.0,
+      "Units": 3.0,
+      "Revenue": 12000.0,
+      "CVR_pct": 7.32
+    },
+    {
+      "DisplayName": "Christ University",
+      "Campaign_Count": 27.0,
+      "Lead_Count": 90.0,
+      "Units": 7.0,
+      "Revenue": 43000.0,
+      "CVR_pct": 7.78
+    },
+    {
+      "DisplayName": "Hr College",
+      "Campaign_Count": 24.0,
+      "Lead_Count": 38.0,
+      "Units": 3.0,
+      "Revenue": 18000.0,
+      "CVR_pct": 7.89
     }
   ],
   "college_summary": {
@@ -6678,5 +6908,12 @@
       "May'26": 26,
       "June'26": 38
     }
+  },
+  "data_quality": {
+    "lead_college_match_rate_pct": 46.0,
+    "lead_dept_classified_rate_pct": 61.0,
+    "fuzzy_match_threshold": 87,
+    "unclassified_dept_leads": 5345,
+    "unmatched_college_leads": 7393
   }
 }
