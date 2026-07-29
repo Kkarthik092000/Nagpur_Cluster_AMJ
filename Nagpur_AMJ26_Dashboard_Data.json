@@ -2,66 +2,66 @@
   "scoreboard_monthly": [
     {
       "Month": "April'26",
-      "Leads": 3379,
-      "Campaigns": 992,
-      "Sales": 217,
-      "Revenue": 1119500,
-      "Pitches": 2309,
-      "LPC": 3.41,
-      "AOV": 5159.0,
-      "CVR_pitch": 9.4,
-      "CVR_lead": 6.42,
+      "Leads": 3658,
+      "Campaigns": 1101,
+      "Sales": 240,
+      "Revenue": 1229500,
+      "Pitches": 2583,
+      "LPC": 3.32,
+      "AOV": 5123.0,
+      "CVR_pitch": 9.29,
+      "CVR_lead": 6.56,
       "Target": 2450000.0,
       "TeamSize": 28,
-      "Variance": -1330500.0,
-      "Achievement_pct": 45.7
+      "Variance": -1220500.0,
+      "Achievement_pct": 50.2
     },
     {
       "Month": "May'26",
-      "Leads": 5345,
-      "Campaigns": 1623,
-      "Sales": 319,
-      "Revenue": 1616000,
-      "Pitches": 3465,
-      "LPC": 3.29,
-      "AOV": 5066.0,
-      "CVR_pitch": 9.21,
-      "CVR_lead": 5.97,
+      "Leads": 5258,
+      "Campaigns": 1563,
+      "Sales": 346,
+      "Revenue": 1779000,
+      "Pitches": 3426,
+      "LPC": 3.36,
+      "AOV": 5142.0,
+      "CVR_pitch": 10.1,
+      "CVR_lead": 6.58,
       "Target": 2640000.0,
       "TeamSize": 26,
-      "Variance": -1024000.0,
-      "Achievement_pct": 61.2
+      "Variance": -861000.0,
+      "Achievement_pct": 67.4
     },
     {
       "Month": "June'26",
-      "Leads": 5519,
-      "Campaigns": 1401,
-      "Sales": 387,
-      "Revenue": 2204000,
-      "Pitches": 2834,
-      "LPC": 3.94,
-      "AOV": 5695.0,
-      "CVR_pitch": 13.66,
-      "CVR_lead": 7.01,
+      "Leads": 5406,
+      "Campaigns": 1363,
+      "Sales": 358,
+      "Revenue": 2031000,
+      "Pitches": 2697,
+      "LPC": 3.97,
+      "AOV": 5673.0,
+      "CVR_pitch": 13.27,
+      "CVR_lead": 6.62,
       "Target": 3000000.0,
       "TeamSize": 38,
-      "Variance": -796000.0,
-      "Achievement_pct": 73.5
+      "Variance": -969000.0,
+      "Achievement_pct": 67.7
     }
   ],
   "quarter_totals": {
     "Target": 8090000.0,
-    "Revenue": 4939500.0,
-    "Variance": -3150500.0,
-    "Achievement_pct": 61.1,
-    "Leads": 14243,
-    "Campaigns": 4016,
-    "Sales": 923,
-    "Pitches": 8608,
-    "LPC": 3.55,
-    "AOV": 5352.0,
-    "CVR_pitch": 10.72,
-    "CVR_lead": 6.48,
+    "Revenue": 5039500.0,
+    "Variance": -3050500.0,
+    "Achievement_pct": 62.3,
+    "Leads": 14322,
+    "Campaigns": 4027,
+    "Sales": 944,
+    "Pitches": 8706,
+    "LPC": 3.56,
+    "AOV": 5338.0,
+    "CVR_pitch": 10.84,
+    "CVR_lead": 6.59,
     "TeamSize_June": 38,
     "TeamSize_April": 28
   },
@@ -392,7 +392,7 @@
     },
     {
       "DateStr": "2026-05-01",
-      "Month": "May'26",
+      "Month": "April'26",
       "Leads": 206,
       "Campaigns": 66,
       "Sales": 15,
@@ -404,7 +404,7 @@
     },
     {
       "DateStr": "2026-05-02",
-      "Month": "May'26",
+      "Month": "April'26",
       "Leads": 73,
       "Campaigns": 43,
       "Sales": 8,
@@ -764,7 +764,7 @@
     },
     {
       "DateStr": "2026-06-01",
-      "Month": "June'26",
+      "Month": "May'26",
       "Leads": 147,
       "Campaigns": 44,
       "Sales": 17,
@@ -776,7 +776,7 @@
     },
     {
       "DateStr": "2026-06-02",
-      "Month": "June'26",
+      "Month": "May'26",
       "Leads": 45,
       "Campaigns": 5,
       "Sales": 33,
@@ -1121,6 +1121,18 @@
       "LPC": 4.65,
       "AOV": 5227.0,
       "CVR": 15.6
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Leads": 79,
+      "Campaigns": 11,
+      "Sales": 21,
+      "Revenue": 100000,
+      "Pitches": 98,
+      "LPC": 7.18,
+      "AOV": 4762.0,
+      "CVR": 21.43
     }
   ],
   "daily_team": [
@@ -1257,6 +1269,16 @@
     {
       "DateStr": "2026-04-08",
       "Month": "April'26",
+      "Team": "Nova",
+      "Leads": 37,
+      "Campaigns": 14,
+      "Sales": 2,
+      "Revenue": 10000,
+      "Pitches": 33
+    },
+    {
+      "DateStr": "2026-04-08",
+      "Month": "April'26",
       "Team": "Aces",
       "Leads": 42,
       "Campaigns": 18,
@@ -1275,14 +1297,14 @@
       "Pitches": 26
     },
     {
-      "DateStr": "2026-04-08",
+      "DateStr": "2026-04-09",
       "Month": "April'26",
-      "Team": "Nova",
-      "Leads": 37,
-      "Campaigns": 14,
-      "Sales": 2,
-      "Revenue": 10000,
-      "Pitches": 33
+      "Team": "Aces",
+      "Leads": 68,
+      "Campaigns": 12,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 21
     },
     {
       "DateStr": "2026-04-09",
@@ -1315,16 +1337,6 @@
       "Pitches": 37
     },
     {
-      "DateStr": "2026-04-09",
-      "Month": "April'26",
-      "Team": "Aces",
-      "Leads": 68,
-      "Campaigns": 12,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 21
-    },
-    {
       "DateStr": "2026-04-10",
       "Month": "April'26",
       "Team": "Nova",
@@ -1337,12 +1349,12 @@
     {
       "DateStr": "2026-04-10",
       "Month": "April'26",
-      "Team": "Aces",
-      "Leads": 13,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 14
+      "Team": "Phoenix Nagpur",
+      "Leads": 25,
+      "Campaigns": 14,
+      "Sales": 1,
+      "Revenue": 8000,
+      "Pitches": 20
     },
     {
       "DateStr": "2026-04-10",
@@ -1357,12 +1369,22 @@
     {
       "DateStr": "2026-04-10",
       "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 25,
-      "Campaigns": 14,
-      "Sales": 1,
-      "Revenue": 8000,
-      "Pitches": 20
+      "Team": "Aces",
+      "Leads": 13,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 14
+    },
+    {
+      "DateStr": "2026-04-11",
+      "Month": "April'26",
+      "Team": "Nova",
+      "Leads": 32,
+      "Campaigns": 4,
+      "Sales": 14,
+      "Revenue": 71000,
+      "Pitches": 49
     },
     {
       "DateStr": "2026-04-11",
@@ -1393,16 +1415,6 @@
       "Sales": 4,
       "Revenue": 15000,
       "Pitches": 19
-    },
-    {
-      "DateStr": "2026-04-11",
-      "Month": "April'26",
-      "Team": "Nova",
-      "Leads": 32,
-      "Campaigns": 4,
-      "Sales": 14,
-      "Revenue": 71000,
-      "Pitches": 49
     },
     {
       "DateStr": "2026-04-12",
@@ -1457,16 +1469,6 @@
     {
       "DateStr": "2026-04-13",
       "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 21,
-      "Campaigns": 14,
-      "Sales": 2,
-      "Revenue": 9000,
-      "Pitches": 19
-    },
-    {
-      "DateStr": "2026-04-13",
-      "Month": "April'26",
       "Team": "Nova",
       "Leads": 34,
       "Campaigns": 9,
@@ -1483,6 +1485,16 @@
       "Sales": 1,
       "Revenue": 6000,
       "Pitches": 13
+    },
+    {
+      "DateStr": "2026-04-13",
+      "Month": "April'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 21,
+      "Campaigns": 14,
+      "Sales": 2,
+      "Revenue": 9000,
+      "Pitches": 19
     },
     {
       "DateStr": "2026-04-14",
@@ -1527,6 +1539,16 @@
     {
       "DateStr": "2026-04-15",
       "Month": "April'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 34,
+      "Campaigns": 12,
+      "Sales": 3,
+      "Revenue": 17000,
+      "Pitches": 23
+    },
+    {
+      "DateStr": "2026-04-15",
+      "Month": "April'26",
       "Team": "Aces",
       "Leads": 5,
       "Campaigns": 12,
@@ -1547,32 +1569,12 @@
     {
       "DateStr": "2026-04-15",
       "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 34,
-      "Campaigns": 12,
-      "Sales": 3,
-      "Revenue": 17000,
-      "Pitches": 23
-    },
-    {
-      "DateStr": "2026-04-15",
-      "Month": "April'26",
       "Team": "Titans",
       "Leads": 117,
       "Campaigns": 14,
       "Sales": 2,
       "Revenue": 11000,
       "Pitches": 24
-    },
-    {
-      "DateStr": "2026-04-16",
-      "Month": "April'26",
-      "Team": "Aces",
-      "Leads": 50,
-      "Campaigns": 8,
-      "Sales": 2,
-      "Revenue": 12000,
-      "Pitches": 22
     },
     {
       "DateStr": "2026-04-16",
@@ -1605,14 +1607,14 @@
       "Pitches": 27
     },
     {
-      "DateStr": "2026-04-17",
+      "DateStr": "2026-04-16",
       "Month": "April'26",
-      "Team": "Titans",
-      "Leads": 72,
-      "Campaigns": 12,
-      "Sales": 5,
-      "Revenue": 29000,
-      "Pitches": 29
+      "Team": "Aces",
+      "Leads": 50,
+      "Campaigns": 8,
+      "Sales": 2,
+      "Revenue": 12000,
+      "Pitches": 22
     },
     {
       "DateStr": "2026-04-17",
@@ -1623,6 +1625,16 @@
       "Sales": 4,
       "Revenue": 20000,
       "Pitches": 30
+    },
+    {
+      "DateStr": "2026-04-17",
+      "Month": "April'26",
+      "Team": "Titans",
+      "Leads": 72,
+      "Campaigns": 12,
+      "Sales": 5,
+      "Revenue": 29000,
+      "Pitches": 29
     },
     {
       "DateStr": "2026-04-17",
@@ -1647,12 +1659,12 @@
     {
       "DateStr": "2026-04-18",
       "Month": "April'26",
-      "Team": "Titans",
-      "Leads": 47,
-      "Campaigns": 8,
-      "Sales": 5,
-      "Revenue": 28000,
-      "Pitches": 20
+      "Team": "Phoenix Nagpur",
+      "Leads": 22,
+      "Campaigns": 10,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 16
     },
     {
       "DateStr": "2026-04-18",
@@ -1667,12 +1679,12 @@
     {
       "DateStr": "2026-04-18",
       "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 22,
-      "Campaigns": 10,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 16
+      "Team": "Titans",
+      "Leads": 47,
+      "Campaigns": 8,
+      "Sales": 5,
+      "Revenue": 28000,
+      "Pitches": 20
     },
     {
       "DateStr": "2026-04-18",
@@ -1807,6 +1819,16 @@
     {
       "DateStr": "2026-04-22",
       "Month": "April'26",
+      "Team": "Titans",
+      "Leads": 47,
+      "Campaigns": 13,
+      "Sales": 3,
+      "Revenue": 16000,
+      "Pitches": 43
+    },
+    {
+      "DateStr": "2026-04-22",
+      "Month": "April'26",
       "Team": "Nova",
       "Leads": 84,
       "Campaigns": 17,
@@ -1823,16 +1845,6 @@
       "Sales": 1,
       "Revenue": 3000,
       "Pitches": 36
-    },
-    {
-      "DateStr": "2026-04-22",
-      "Month": "April'26",
-      "Team": "Titans",
-      "Leads": 47,
-      "Campaigns": 13,
-      "Sales": 3,
-      "Revenue": 16000,
-      "Pitches": 43
     },
     {
       "DateStr": "2026-04-22",
@@ -2057,6 +2069,16 @@
     {
       "DateStr": "2026-04-28",
       "Month": "April'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 16,
+      "Campaigns": 17,
+      "Sales": 1,
+      "Revenue": 3000,
+      "Pitches": 26
+    },
+    {
+      "DateStr": "2026-04-28",
+      "Month": "April'26",
       "Team": "Nova",
       "Leads": 24,
       "Campaigns": 13,
@@ -2075,14 +2097,14 @@
       "Pitches": 40
     },
     {
-      "DateStr": "2026-04-28",
+      "DateStr": "2026-04-29",
       "Month": "April'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 16,
-      "Campaigns": 17,
-      "Sales": 1,
-      "Revenue": 3000,
-      "Pitches": 26
+      "Leads": 24,
+      "Campaigns": 9,
+      "Sales": 5,
+      "Revenue": 26000,
+      "Pitches": 28
     },
     {
       "DateStr": "2026-04-29",
@@ -2093,16 +2115,6 @@
       "Sales": 1,
       "Revenue": 6000,
       "Pitches": 34
-    },
-    {
-      "DateStr": "2026-04-29",
-      "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 24,
-      "Campaigns": 9,
-      "Sales": 5,
-      "Revenue": 26000,
-      "Pitches": 28
     },
     {
       "DateStr": "2026-04-29",
@@ -2123,16 +2135,6 @@
       "Sales": 4,
       "Revenue": 20000,
       "Pitches": 24
-    },
-    {
-      "DateStr": "2026-04-30",
-      "Month": "April'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 10,
-      "Campaigns": 10,
-      "Sales": 4,
-      "Revenue": 16000,
-      "Pitches": 23
     },
     {
       "DateStr": "2026-04-30",
@@ -2165,8 +2167,18 @@
       "Pitches": 31
     },
     {
+      "DateStr": "2026-04-30",
+      "Month": "April'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 10,
+      "Campaigns": 10,
+      "Sales": 4,
+      "Revenue": 16000,
+      "Pitches": 23
+    },
+    {
       "DateStr": "2026-05-01",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Phoenix Nagpur",
       "Leads": 14,
       "Campaigns": 14,
@@ -2176,7 +2188,7 @@
     },
     {
       "DateStr": "2026-05-01",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Nova",
       "Leads": 38,
       "Campaigns": 12,
@@ -2186,7 +2198,7 @@
     },
     {
       "DateStr": "2026-05-01",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Titans",
       "Leads": 69,
       "Campaigns": 14,
@@ -2196,7 +2208,7 @@
     },
     {
       "DateStr": "2026-05-01",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Aces",
       "Leads": 85,
       "Campaigns": 26,
@@ -2206,7 +2218,7 @@
     },
     {
       "DateStr": "2026-05-02",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Aces",
       "Leads": 35,
       "Campaigns": 2,
@@ -2216,7 +2228,7 @@
     },
     {
       "DateStr": "2026-05-02",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Phoenix Nagpur",
       "Leads": 9,
       "Campaigns": 16,
@@ -2226,7 +2238,7 @@
     },
     {
       "DateStr": "2026-05-02",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Titans",
       "Leads": 11,
       "Campaigns": 19,
@@ -2236,7 +2248,7 @@
     },
     {
       "DateStr": "2026-05-02",
-      "Month": "May'26",
+      "Month": "April'26",
       "Team": "Nova",
       "Leads": 18,
       "Campaigns": 6,
@@ -2407,22 +2419,22 @@
     {
       "DateStr": "2026-05-07",
       "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 27,
-      "Campaigns": 7,
-      "Sales": 1,
-      "Revenue": 3000,
-      "Pitches": 4
-    },
-    {
-      "DateStr": "2026-05-07",
-      "Month": "May'26",
       "Team": "Titans",
       "Leads": 23,
       "Campaigns": 12,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 32
+    },
+    {
+      "DateStr": "2026-05-07",
+      "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 27,
+      "Campaigns": 7,
+      "Sales": 1,
+      "Revenue": 3000,
+      "Pitches": 4
     },
     {
       "DateStr": "2026-05-07",
@@ -2487,6 +2499,16 @@
     {
       "DateStr": "2026-05-09",
       "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 44,
+      "Campaigns": 31,
+      "Sales": 2,
+      "Revenue": 8000,
+      "Pitches": 56
+    },
+    {
+      "DateStr": "2026-05-09",
+      "Month": "May'26",
       "Team": "Aces",
       "Leads": 52,
       "Campaigns": 30,
@@ -2513,16 +2535,6 @@
       "Sales": 2,
       "Revenue": 11000,
       "Pitches": 26
-    },
-    {
-      "DateStr": "2026-05-09",
-      "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 44,
-      "Campaigns": 31,
-      "Sales": 2,
-      "Revenue": 8000,
-      "Pitches": 56
     },
     {
       "DateStr": "2026-05-10",
@@ -2567,6 +2579,16 @@
     {
       "DateStr": "2026-05-11",
       "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 79,
+      "Campaigns": 33,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 44
+    },
+    {
+      "DateStr": "2026-05-11",
+      "Month": "May'26",
       "Team": "Aces",
       "Leads": 24,
       "Campaigns": 14,
@@ -2595,14 +2617,24 @@
       "Pitches": 17
     },
     {
-      "DateStr": "2026-05-11",
+      "DateStr": "2026-05-12",
+      "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 25,
+      "Campaigns": 15,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 22
+    },
+    {
+      "DateStr": "2026-05-12",
       "Month": "May'26",
       "Team": "Titans",
-      "Leads": 79,
-      "Campaigns": 33,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 44
+      "Leads": 67,
+      "Campaigns": 27,
+      "Sales": 4,
+      "Revenue": 20000,
+      "Pitches": 64
     },
     {
       "DateStr": "2026-05-12",
@@ -2625,24 +2657,14 @@
       "Pitches": 30
     },
     {
-      "DateStr": "2026-05-12",
+      "DateStr": "2026-05-13",
       "Month": "May'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 25,
-      "Campaigns": 15,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 22
-    },
-    {
-      "DateStr": "2026-05-12",
-      "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 67,
-      "Campaigns": 27,
+      "Leads": 44,
+      "Campaigns": 21,
       "Sales": 4,
-      "Revenue": 20000,
-      "Pitches": 64
+      "Revenue": 24000,
+      "Pitches": 24
     },
     {
       "DateStr": "2026-05-13",
@@ -2653,16 +2675,6 @@
       "Sales": 2,
       "Revenue": 10000,
       "Pitches": 55
-    },
-    {
-      "DateStr": "2026-05-13",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 44,
-      "Campaigns": 21,
-      "Sales": 4,
-      "Revenue": 24000,
-      "Pitches": 24
     },
     {
       "DateStr": "2026-05-13",
@@ -2727,16 +2739,6 @@
     {
       "DateStr": "2026-05-15",
       "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 56,
-      "Campaigns": 28,
-      "Sales": 3,
-      "Revenue": 15000,
-      "Pitches": 47
-    },
-    {
-      "DateStr": "2026-05-15",
-      "Month": "May'26",
       "Team": "Aces",
       "Leads": 102,
       "Campaigns": 11,
@@ -2763,6 +2765,16 @@
       "Sales": 3,
       "Revenue": 17000,
       "Pitches": 24
+    },
+    {
+      "DateStr": "2026-05-15",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 56,
+      "Campaigns": 28,
+      "Sales": 3,
+      "Revenue": 15000,
+      "Pitches": 47
     },
     {
       "DateStr": "2026-05-16",
@@ -2807,16 +2819,6 @@
     {
       "DateStr": "2026-05-17",
       "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 12,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-05-17",
-      "Month": "May'26",
       "Team": "Aces",
       "Leads": 13,
       "Campaigns": 0,
@@ -2837,6 +2839,16 @@
     {
       "DateStr": "2026-05-17",
       "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 12,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-05-17",
+      "Month": "May'26",
       "Team": "Titans",
       "Leads": 47,
       "Campaigns": 0,
@@ -2847,22 +2859,12 @@
     {
       "DateStr": "2026-05-18",
       "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 46,
-      "Campaigns": 22,
+      "Team": "Aces",
+      "Leads": 37,
+      "Campaigns": 16,
       "Sales": 3,
-      "Revenue": 13000,
-      "Pitches": 42
-    },
-    {
-      "DateStr": "2026-05-18",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 16,
-      "Campaigns": 18,
-      "Sales": 2,
-      "Revenue": 10000,
-      "Pitches": 17
+      "Revenue": 15000,
+      "Pitches": 43
     },
     {
       "DateStr": "2026-05-18",
@@ -2877,32 +2879,32 @@
     {
       "DateStr": "2026-05-18",
       "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 37,
-      "Campaigns": 16,
-      "Sales": 3,
-      "Revenue": 15000,
-      "Pitches": 43
-    },
-    {
-      "DateStr": "2026-05-19",
-      "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 32,
-      "Campaigns": 11,
-      "Sales": 4,
-      "Revenue": 22000,
-      "Pitches": 28
-    },
-    {
-      "DateStr": "2026-05-19",
-      "Month": "May'26",
-      "Team": "Nova",
-      "Leads": 42,
-      "Campaigns": 17,
+      "Team": "Phoenix Nagpur",
+      "Leads": 16,
+      "Campaigns": 18,
       "Sales": 2,
       "Revenue": 10000,
-      "Pitches": 44
+      "Pitches": 17
+    },
+    {
+      "DateStr": "2026-05-18",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 46,
+      "Campaigns": 22,
+      "Sales": 3,
+      "Revenue": 13000,
+      "Pitches": 42
+    },
+    {
+      "DateStr": "2026-05-19",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 47,
+      "Campaigns": 20,
+      "Sales": 4,
+      "Revenue": 17000,
+      "Pitches": 46
     },
     {
       "DateStr": "2026-05-19",
@@ -2917,32 +2919,22 @@
     {
       "DateStr": "2026-05-19",
       "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 47,
-      "Campaigns": 20,
-      "Sales": 4,
-      "Revenue": 17000,
-      "Pitches": 46
-    },
-    {
-      "DateStr": "2026-05-20",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 78,
-      "Campaigns": 8,
+      "Team": "Nova",
+      "Leads": 42,
+      "Campaigns": 17,
       "Sales": 2,
-      "Revenue": 6000,
-      "Pitches": 45
+      "Revenue": 10000,
+      "Pitches": 44
     },
     {
-      "DateStr": "2026-05-20",
+      "DateStr": "2026-05-19",
       "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 41,
-      "Campaigns": 21,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 37
+      "Team": "Aces",
+      "Leads": 32,
+      "Campaigns": 11,
+      "Sales": 4,
+      "Revenue": 22000,
+      "Pitches": 28
     },
     {
       "DateStr": "2026-05-20",
@@ -2963,6 +2955,26 @@
       "Sales": 1,
       "Revenue": 5000,
       "Pitches": 32
+    },
+    {
+      "DateStr": "2026-05-20",
+      "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 78,
+      "Campaigns": 8,
+      "Sales": 2,
+      "Revenue": 6000,
+      "Pitches": 45
+    },
+    {
+      "DateStr": "2026-05-20",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 41,
+      "Campaigns": 21,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 37
     },
     {
       "DateStr": "2026-05-21",
@@ -3007,22 +3019,22 @@
     {
       "DateStr": "2026-05-22",
       "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 29,
+      "Campaigns": 11,
+      "Sales": 1,
+      "Revenue": 3000,
+      "Pitches": 30
+    },
+    {
+      "DateStr": "2026-05-22",
+      "Month": "May'26",
       "Team": "Titans",
       "Leads": 48,
       "Campaigns": 30,
       "Sales": 1,
       "Revenue": 3000,
       "Pitches": 45
-    },
-    {
-      "DateStr": "2026-05-22",
-      "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 13,
-      "Campaigns": 9,
-      "Sales": 5,
-      "Revenue": 26000,
-      "Pitches": 30
     },
     {
       "DateStr": "2026-05-22",
@@ -3037,32 +3049,12 @@
     {
       "DateStr": "2026-05-22",
       "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 29,
-      "Campaigns": 11,
-      "Sales": 1,
-      "Revenue": 3000,
+      "Team": "Aces",
+      "Leads": 13,
+      "Campaigns": 9,
+      "Sales": 5,
+      "Revenue": 26000,
       "Pitches": 30
-    },
-    {
-      "DateStr": "2026-05-23",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 49,
-      "Campaigns": 6,
-      "Sales": 1,
-      "Revenue": 3000,
-      "Pitches": 17
-    },
-    {
-      "DateStr": "2026-05-23",
-      "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 27,
-      "Campaigns": 15,
-      "Sales": 3,
-      "Revenue": 16000,
-      "Pitches": 28
     },
     {
       "DateStr": "2026-05-23",
@@ -3085,24 +3077,24 @@
       "Pitches": 36
     },
     {
-      "DateStr": "2026-05-24",
-      "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 10,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-05-24",
+      "DateStr": "2026-05-23",
       "Month": "May'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 1,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
+      "Leads": 49,
+      "Campaigns": 6,
+      "Sales": 1,
+      "Revenue": 3000,
+      "Pitches": 17
+    },
+    {
+      "DateStr": "2026-05-23",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 27,
+      "Campaigns": 15,
+      "Sales": 3,
+      "Revenue": 16000,
+      "Pitches": 28
     },
     {
       "DateStr": "2026-05-24",
@@ -3125,24 +3117,34 @@
       "Pitches": 0
     },
     {
-      "DateStr": "2026-05-25",
+      "DateStr": "2026-05-24",
       "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 66,
-      "Campaigns": 10,
-      "Sales": 3,
-      "Revenue": 16000,
-      "Pitches": 35
+      "Team": "Phoenix Nagpur",
+      "Leads": 1,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-05-24",
+      "Month": "May'26",
+      "Team": "Titans",
+      "Leads": 10,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
     },
     {
       "DateStr": "2026-05-25",
       "Month": "May'26",
-      "Team": "Nova",
-      "Leads": 75,
-      "Campaigns": 13,
-      "Sales": 6,
-      "Revenue": 31000,
-      "Pitches": 39
+      "Team": "Titans",
+      "Leads": 32,
+      "Campaigns": 29,
+      "Sales": 3,
+      "Revenue": 13000,
+      "Pitches": 43
     },
     {
       "DateStr": "2026-05-25",
@@ -3157,12 +3159,22 @@
     {
       "DateStr": "2026-05-25",
       "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 32,
-      "Campaigns": 29,
+      "Team": "Nova",
+      "Leads": 75,
+      "Campaigns": 13,
+      "Sales": 6,
+      "Revenue": 31000,
+      "Pitches": 39
+    },
+    {
+      "DateStr": "2026-05-25",
+      "Month": "May'26",
+      "Team": "Aces",
+      "Leads": 66,
+      "Campaigns": 10,
       "Sales": 3,
-      "Revenue": 13000,
-      "Pitches": 43
+      "Revenue": 16000,
+      "Pitches": 35
     },
     {
       "DateStr": "2026-05-26",
@@ -3207,6 +3219,26 @@
     {
       "DateStr": "2026-05-27",
       "Month": "May'26",
+      "Team": "Aces",
+      "Leads": 55,
+      "Campaigns": 12,
+      "Sales": 6,
+      "Revenue": 34000,
+      "Pitches": 33
+    },
+    {
+      "DateStr": "2026-05-27",
+      "Month": "May'26",
+      "Team": "Nova",
+      "Leads": 46,
+      "Campaigns": 7,
+      "Sales": 10,
+      "Revenue": 50000,
+      "Pitches": 41
+    },
+    {
+      "DateStr": "2026-05-27",
+      "Month": "May'26",
       "Team": "Phoenix Nagpur",
       "Leads": 26,
       "Campaigns": 14,
@@ -3225,24 +3257,24 @@
       "Pitches": 37
     },
     {
-      "DateStr": "2026-05-27",
+      "DateStr": "2026-05-28",
       "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 55,
-      "Campaigns": 12,
-      "Sales": 6,
-      "Revenue": 34000,
-      "Pitches": 33
+      "Team": "Titans",
+      "Leads": 52,
+      "Campaigns": 22,
+      "Sales": 5,
+      "Revenue": 23000,
+      "Pitches": 44
     },
     {
-      "DateStr": "2026-05-27",
+      "DateStr": "2026-05-28",
       "Month": "May'26",
-      "Team": "Nova",
-      "Leads": 46,
-      "Campaigns": 7,
-      "Sales": 10,
-      "Revenue": 50000,
-      "Pitches": 41
+      "Team": "Phoenix Nagpur",
+      "Leads": 42,
+      "Campaigns": 23,
+      "Sales": 1,
+      "Revenue": 7000,
+      "Pitches": 14
     },
     {
       "DateStr": "2026-05-28",
@@ -3265,36 +3297,6 @@
       "Pitches": 33
     },
     {
-      "DateStr": "2026-05-28",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 42,
-      "Campaigns": 23,
-      "Sales": 1,
-      "Revenue": 7000,
-      "Pitches": 14
-    },
-    {
-      "DateStr": "2026-05-28",
-      "Month": "May'26",
-      "Team": "Titans",
-      "Leads": 52,
-      "Campaigns": 22,
-      "Sales": 5,
-      "Revenue": 23000,
-      "Pitches": 44
-    },
-    {
-      "DateStr": "2026-05-29",
-      "Month": "May'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 17,
-      "Campaigns": 13,
-      "Sales": 2,
-      "Revenue": 12000,
-      "Pitches": 21
-    },
-    {
       "DateStr": "2026-05-29",
       "Month": "May'26",
       "Team": "Aces",
@@ -3313,6 +3315,26 @@
       "Sales": 3,
       "Revenue": 14000,
       "Pitches": 34
+    },
+    {
+      "DateStr": "2026-05-29",
+      "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 17,
+      "Campaigns": 13,
+      "Sales": 2,
+      "Revenue": 12000,
+      "Pitches": 21
+    },
+    {
+      "DateStr": "2026-05-30",
+      "Month": "May'26",
+      "Team": "Aces",
+      "Leads": 44,
+      "Campaigns": 12,
+      "Sales": 6,
+      "Revenue": 29000,
+      "Pitches": 44
     },
     {
       "DateStr": "2026-05-30",
@@ -3335,26 +3357,6 @@
       "Pitches": 14
     },
     {
-      "DateStr": "2026-05-30",
-      "Month": "May'26",
-      "Team": "Aces",
-      "Leads": 44,
-      "Campaigns": 12,
-      "Sales": 6,
-      "Revenue": 29000,
-      "Pitches": 44
-    },
-    {
-      "DateStr": "2026-05-31",
-      "Month": "May'26",
-      "Team": "Nova",
-      "Leads": 105,
-      "Campaigns": 11,
-      "Sales": 6,
-      "Revenue": 31000,
-      "Pitches": 25
-    },
-    {
       "DateStr": "2026-05-31",
       "Month": "May'26",
       "Team": "Phoenix Nagpur",
@@ -3375,18 +3377,28 @@
       "Pitches": 35
     },
     {
-      "DateStr": "2026-06-01",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 76,
-      "Campaigns": 16,
-      "Sales": 2,
-      "Revenue": 11000,
-      "Pitches": 41
+      "DateStr": "2026-05-31",
+      "Month": "May'26",
+      "Team": "Nova",
+      "Leads": 105,
+      "Campaigns": 11,
+      "Sales": 6,
+      "Revenue": 31000,
+      "Pitches": 25
     },
     {
       "DateStr": "2026-06-01",
-      "Month": "June'26",
+      "Month": "May'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 12,
+      "Campaigns": 5,
+      "Sales": 2,
+      "Revenue": 14000,
+      "Pitches": 28
+    },
+    {
+      "DateStr": "2026-06-01",
+      "Month": "May'26",
       "Team": "Nova",
       "Leads": 59,
       "Campaigns": 7,
@@ -3396,17 +3408,17 @@
     },
     {
       "DateStr": "2026-06-01",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 12,
-      "Campaigns": 5,
+      "Month": "May'26",
+      "Team": "Aces",
+      "Leads": 76,
+      "Campaigns": 16,
       "Sales": 2,
-      "Revenue": 14000,
-      "Pitches": 28
+      "Revenue": 11000,
+      "Pitches": 41
     },
     {
       "DateStr": "2026-06-02",
-      "Month": "June'26",
+      "Month": "May'26",
       "Team": "Aces",
       "Leads": 22,
       "Campaigns": 0,
@@ -3416,7 +3428,7 @@
     },
     {
       "DateStr": "2026-06-02",
-      "Month": "June'26",
+      "Month": "May'26",
       "Team": "Nova",
       "Leads": 22,
       "Campaigns": 1,
@@ -3426,13 +3438,43 @@
     },
     {
       "DateStr": "2026-06-02",
-      "Month": "June'26",
+      "Month": "May'26",
       "Team": "Phoenix Nagpur",
       "Leads": 1,
       "Campaigns": 2,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 20
+    },
+    {
+      "DateStr": "2026-06-03",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 3,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-03",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 1,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-03",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 12,
+      "Campaigns": 1,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
     },
     {
       "DateStr": "2026-06-03",
@@ -3455,31 +3497,21 @@
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-03",
+      "DateStr": "2026-06-04",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 1,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
+      "Team": "Titans",
+      "Leads": 56,
+      "Campaigns": 11,
+      "Sales": 1,
+      "Revenue": 5000,
+      "Pitches": 9
     },
     {
-      "DateStr": "2026-06-03",
+      "DateStr": "2026-06-04",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 3,
+      "Team": "SuperNova",
+      "Leads": 8,
       "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-03",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 12,
-      "Campaigns": 1,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
@@ -3487,8 +3519,28 @@
     {
       "DateStr": "2026-06-04",
       "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 8,
+      "Team": "Phoenix Nagpur",
+      "Leads": 18,
+      "Campaigns": 5,
+      "Sales": 1,
+      "Revenue": 5000,
+      "Pitches": 11
+    },
+    {
+      "DateStr": "2026-06-04",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 11,
+      "Campaigns": 4,
+      "Sales": 7,
+      "Revenue": 48000,
+      "Pitches": 24
+    },
+    {
+      "DateStr": "2026-06-04",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 11,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
@@ -3505,44 +3557,44 @@
       "Pitches": 9
     },
     {
-      "DateStr": "2026-06-04",
+      "DateStr": "2026-06-05",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 11,
-      "Campaigns": 0,
+      "Team": "Aces",
+      "Leads": 36,
+      "Campaigns": 20,
       "Sales": 0,
       "Revenue": 0,
+      "Pitches": 27
+    },
+    {
+      "DateStr": "2026-06-05",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 5,
+      "Campaigns": 0,
+      "Sales": 1,
+      "Revenue": 7000,
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-04",
+      "DateStr": "2026-06-05",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 11,
-      "Campaigns": 4,
-      "Sales": 7,
-      "Revenue": 48000,
-      "Pitches": 24
+      "Leads": 15,
+      "Campaigns": 10,
+      "Sales": 2,
+      "Revenue": 16000,
+      "Pitches": 23
     },
     {
-      "DateStr": "2026-06-04",
+      "DateStr": "2026-06-05",
       "Month": "June'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 18,
+      "Leads": 1,
       "Campaigns": 5,
       "Sales": 1,
-      "Revenue": 5000,
-      "Pitches": 11
-    },
-    {
-      "DateStr": "2026-06-04",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 56,
-      "Campaigns": 11,
-      "Sales": 1,
-      "Revenue": 5000,
-      "Pitches": 9
+      "Revenue": 6000,
+      "Pitches": 6
     },
     {
       "DateStr": "2026-06-05",
@@ -3565,46 +3617,6 @@
       "Pitches": 25
     },
     {
-      "DateStr": "2026-06-05",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 1,
-      "Campaigns": 5,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 6
-    },
-    {
-      "DateStr": "2026-06-05",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 15,
-      "Campaigns": 10,
-      "Sales": 2,
-      "Revenue": 16000,
-      "Pitches": 23
-    },
-    {
-      "DateStr": "2026-06-05",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 5,
-      "Campaigns": 0,
-      "Sales": 1,
-      "Revenue": 7000,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-05",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 36,
-      "Campaigns": 20,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 27
-    },
-    {
       "DateStr": "2026-06-06",
       "Month": "June'26",
       "Team": "SuperNova",
@@ -3613,16 +3625,6 @@
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-06",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 14,
-      "Campaigns": 9,
-      "Sales": 5,
-      "Revenue": 26000,
-      "Pitches": 24
     },
     {
       "DateStr": "2026-06-06",
@@ -3637,12 +3639,12 @@
     {
       "DateStr": "2026-06-06",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 26,
-      "Campaigns": 24,
-      "Sales": 2,
-      "Revenue": 10000,
-      "Pitches": 23
+      "Team": "Titans",
+      "Leads": 14,
+      "Campaigns": 9,
+      "Sales": 5,
+      "Revenue": 26000,
+      "Pitches": 24
     },
     {
       "DateStr": "2026-06-06",
@@ -3653,6 +3655,16 @@
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-06",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 26,
+      "Campaigns": 24,
+      "Sales": 2,
+      "Revenue": 10000,
+      "Pitches": 23
     },
     {
       "DateStr": "2026-06-06",
@@ -3727,32 +3739,22 @@
     {
       "DateStr": "2026-06-08",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 51,
-      "Campaigns": 13,
-      "Sales": 1,
-      "Revenue": 5000,
-      "Pitches": 28
+      "Team": "Titans",
+      "Leads": 55,
+      "Campaigns": 24,
+      "Sales": 7,
+      "Revenue": 39000,
+      "Pitches": 43
     },
     {
       "DateStr": "2026-06-08",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 23,
+      "Team": "SuperNova",
+      "Leads": 20,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-08",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 16,
-      "Campaigns": 8,
-      "Sales": 5,
-      "Revenue": 28000,
-      "Pitches": 25
     },
     {
       "DateStr": "2026-06-08",
@@ -3767,8 +3769,18 @@
     {
       "DateStr": "2026-06-08",
       "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 20,
+      "Team": "Nova",
+      "Leads": 16,
+      "Campaigns": 8,
+      "Sales": 5,
+      "Revenue": 28000,
+      "Pitches": 25
+    },
+    {
+      "DateStr": "2026-06-08",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 23,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
@@ -3777,52 +3789,12 @@
     {
       "DateStr": "2026-06-08",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 55,
-      "Campaigns": 24,
-      "Sales": 7,
-      "Revenue": 39000,
-      "Pitches": 43
-    },
-    {
-      "DateStr": "2026-06-09",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 14,
-      "Campaigns": 0,
-      "Sales": 2,
-      "Revenue": 12000,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-09",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 94,
-      "Campaigns": 19,
-      "Sales": 4,
-      "Revenue": 20000,
-      "Pitches": 37
-    },
-    {
-      "DateStr": "2026-06-09",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 31,
-      "Campaigns": 26,
-      "Sales": 6,
-      "Revenue": 31000,
-      "Pitches": 45
-    },
-    {
-      "DateStr": "2026-06-09",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 6,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
+      "Team": "Aces",
+      "Leads": 51,
+      "Campaigns": 13,
+      "Sales": 1,
+      "Revenue": 5000,
+      "Pitches": 28
     },
     {
       "DateStr": "2026-06-09",
@@ -3837,6 +3809,16 @@
     {
       "DateStr": "2026-06-09",
       "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 6,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-09",
+      "Month": "June'26",
       "Team": "Nova",
       "Leads": 20,
       "Campaigns": 10,
@@ -3845,44 +3827,34 @@
       "Pitches": 27
     },
     {
-      "DateStr": "2026-06-10",
+      "DateStr": "2026-06-09",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 70,
-      "Campaigns": 9,
+      "Team": "Phoenix Nagpur",
+      "Leads": 94,
+      "Campaigns": 19,
       "Sales": 4,
-      "Revenue": 17000,
-      "Pitches": 13
+      "Revenue": 20000,
+      "Pitches": 37
     },
     {
-      "DateStr": "2026-06-10",
+      "DateStr": "2026-06-09",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 19,
+      "Team": "SuperNova",
+      "Leads": 14,
       "Campaigns": 0,
       "Sales": 2,
-      "Revenue": 10000,
+      "Revenue": 12000,
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-10",
+      "DateStr": "2026-06-09",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 37,
-      "Campaigns": 7,
-      "Sales": 2,
-      "Revenue": 14000,
-      "Pitches": 29
-    },
-    {
-      "DateStr": "2026-06-10",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 43,
-      "Campaigns": 11,
-      "Sales": 5,
+      "Team": "Titans",
+      "Leads": 31,
+      "Campaigns": 26,
+      "Sales": 6,
       "Revenue": 31000,
-      "Pitches": 32
+      "Pitches": 45
     },
     {
       "DateStr": "2026-06-10",
@@ -3897,6 +3869,16 @@
     {
       "DateStr": "2026-06-10",
       "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 43,
+      "Campaigns": 11,
+      "Sales": 5,
+      "Revenue": 31000,
+      "Pitches": 32
+    },
+    {
+      "DateStr": "2026-06-10",
+      "Month": "June'26",
       "Team": "Titans",
       "Leads": 57,
       "Campaigns": 25,
@@ -3905,44 +3887,34 @@
       "Pitches": 38
     },
     {
-      "DateStr": "2026-06-11",
+      "DateStr": "2026-06-10",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 71,
-      "Campaigns": 17,
-      "Sales": 4,
-      "Revenue": 25000,
-      "Pitches": 37
-    },
-    {
-      "DateStr": "2026-06-11",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 5,
-      "Campaigns": 3,
+      "Team": "Aces 2.0",
+      "Leads": 19,
+      "Campaigns": 0,
       "Sales": 2,
-      "Revenue": 12000,
-      "Pitches": 5
+      "Revenue": 10000,
+      "Pitches": 0
     },
     {
-      "DateStr": "2026-06-11",
+      "DateStr": "2026-06-10",
       "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 36,
-      "Campaigns": 10,
-      "Sales": 1,
-      "Revenue": 7000,
-      "Pitches": 32
+      "Team": "Aces",
+      "Leads": 70,
+      "Campaigns": 9,
+      "Sales": 4,
+      "Revenue": 17000,
+      "Pitches": 13
     },
     {
-      "DateStr": "2026-06-11",
+      "DateStr": "2026-06-10",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 66,
-      "Campaigns": 11,
-      "Sales": 7,
-      "Revenue": 38000,
-      "Pitches": 32
+      "Leads": 37,
+      "Campaigns": 7,
+      "Sales": 2,
+      "Revenue": 14000,
+      "Pitches": 29
     },
     {
       "DateStr": "2026-06-11",
@@ -3965,44 +3937,44 @@
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-12",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 68,
-      "Campaigns": 19,
-      "Sales": 5,
-      "Revenue": 27000,
-      "Pitches": 36
-    },
-    {
-      "DateStr": "2026-06-12",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 25,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-12",
+      "DateStr": "2026-06-11",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 69,
-      "Campaigns": 8,
-      "Sales": 4,
-      "Revenue": 21000,
-      "Pitches": 33
+      "Leads": 66,
+      "Campaigns": 11,
+      "Sales": 7,
+      "Revenue": 38000,
+      "Pitches": 32
     },
     {
-      "DateStr": "2026-06-12",
+      "DateStr": "2026-06-11",
       "Month": "June'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 32,
-      "Campaigns": 11,
-      "Sales": 3,
-      "Revenue": 19000,
-      "Pitches": 18
+      "Leads": 36,
+      "Campaigns": 10,
+      "Sales": 1,
+      "Revenue": 7000,
+      "Pitches": 32
+    },
+    {
+      "DateStr": "2026-06-11",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 5,
+      "Campaigns": 3,
+      "Sales": 2,
+      "Revenue": 12000,
+      "Pitches": 5
+    },
+    {
+      "DateStr": "2026-06-11",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 71,
+      "Campaigns": 17,
+      "Sales": 4,
+      "Revenue": 25000,
+      "Pitches": 37
     },
     {
       "DateStr": "2026-06-12",
@@ -4017,12 +3989,52 @@
     {
       "DateStr": "2026-06-12",
       "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 32,
+      "Campaigns": 11,
+      "Sales": 3,
+      "Revenue": 19000,
+      "Pitches": 18
+    },
+    {
+      "DateStr": "2026-06-12",
+      "Month": "June'26",
       "Team": "Titans",
       "Leads": 31,
       "Campaigns": 21,
       "Sales": 6,
       "Revenue": 30000,
       "Pitches": 46
+    },
+    {
+      "DateStr": "2026-06-12",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 25,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-12",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 68,
+      "Campaigns": 19,
+      "Sales": 5,
+      "Revenue": 27000,
+      "Pitches": 36
+    },
+    {
+      "DateStr": "2026-06-12",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 69,
+      "Campaigns": 8,
+      "Sales": 4,
+      "Revenue": 21000,
+      "Pitches": 33
     },
     {
       "DateStr": "2026-06-13",
@@ -4087,28 +4099,8 @@
     {
       "DateStr": "2026-06-14",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 6,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-14",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 5,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-14",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 13,
+      "Team": "Aces",
+      "Leads": 17,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
@@ -4127,8 +4119,8 @@
     {
       "DateStr": "2026-06-14",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 17,
+      "Team": "Nova",
+      "Leads": 8,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
@@ -4137,12 +4129,62 @@
     {
       "DateStr": "2026-06-14",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 8,
+      "Team": "Phoenix Nagpur",
+      "Leads": 13,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-14",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 5,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-14",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 6,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-15",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 9,
+      "Campaigns": 4,
+      "Sales": 3,
+      "Revenue": 18000,
+      "Pitches": 11
+    },
+    {
+      "DateStr": "2026-06-15",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 25,
+      "Campaigns": 24,
+      "Sales": 2,
+      "Revenue": 11000,
+      "Pitches": 37
+    },
+    {
+      "DateStr": "2026-06-15",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 8,
+      "Campaigns": 10,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 16
     },
     {
       "DateStr": "2026-06-15",
@@ -4175,64 +4217,14 @@
       "Pitches": 28
     },
     {
-      "DateStr": "2026-06-15",
+      "DateStr": "2026-06-16",
       "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 8,
-      "Campaigns": 10,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 16
-    },
-    {
-      "DateStr": "2026-06-15",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 9,
-      "Campaigns": 4,
-      "Sales": 3,
-      "Revenue": 18000,
-      "Pitches": 11
-    },
-    {
-      "DateStr": "2026-06-15",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 25,
-      "Campaigns": 24,
+      "Team": "Aces",
+      "Leads": 43,
+      "Campaigns": 16,
       "Sales": 2,
       "Revenue": 11000,
-      "Pitches": 37
-    },
-    {
-      "DateStr": "2026-06-16",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 53,
-      "Campaigns": 10,
-      "Sales": 1,
-      "Revenue": 5000,
-      "Pitches": 23
-    },
-    {
-      "DateStr": "2026-06-16",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 40,
-      "Campaigns": 5,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 13
-    },
-    {
-      "DateStr": "2026-06-16",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 24,
-      "Campaigns": 16,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 17
+      "Pitches": 15
     },
     {
       "DateStr": "2026-06-16",
@@ -4247,22 +4239,72 @@
     {
       "DateStr": "2026-06-16",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 43,
-      "Campaigns": 16,
-      "Sales": 2,
-      "Revenue": 11000,
-      "Pitches": 15
-    },
-    {
-      "DateStr": "2026-06-16",
-      "Month": "June'26",
       "Team": "Nova",
       "Leads": 70,
       "Campaigns": 14,
       "Sales": 2,
       "Revenue": 10000,
       "Pitches": 28
+    },
+    {
+      "DateStr": "2026-06-16",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 24,
+      "Campaigns": 16,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 17
+    },
+    {
+      "DateStr": "2026-06-16",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 40,
+      "Campaigns": 5,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 13
+    },
+    {
+      "DateStr": "2026-06-16",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 53,
+      "Campaigns": 10,
+      "Sales": 1,
+      "Revenue": 5000,
+      "Pitches": 23
+    },
+    {
+      "DateStr": "2026-06-17",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 23,
+      "Campaigns": 14,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 32
+    },
+    {
+      "DateStr": "2026-06-17",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 34,
+      "Campaigns": 9,
+      "Sales": 4,
+      "Revenue": 22000,
+      "Pitches": 36
+    },
+    {
+      "DateStr": "2026-06-17",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 16,
+      "Campaigns": 5,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 3
     },
     {
       "DateStr": "2026-06-17",
@@ -4287,82 +4329,12 @@
     {
       "DateStr": "2026-06-17",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 34,
-      "Campaigns": 9,
-      "Sales": 4,
-      "Revenue": 22000,
-      "Pitches": 36
-    },
-    {
-      "DateStr": "2026-06-17",
-      "Month": "June'26",
       "Team": "Phoenix Nagpur",
       "Leads": 27,
       "Campaigns": 6,
       "Sales": 1,
       "Revenue": 7000,
       "Pitches": 14
-    },
-    {
-      "DateStr": "2026-06-17",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 16,
-      "Campaigns": 5,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 3
-    },
-    {
-      "DateStr": "2026-06-17",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 23,
-      "Campaigns": 14,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 32
-    },
-    {
-      "DateStr": "2026-06-18",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 119,
-      "Campaigns": 19,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 27
-    },
-    {
-      "DateStr": "2026-06-18",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 32,
-      "Campaigns": 7,
-      "Sales": 3,
-      "Revenue": 16000,
-      "Pitches": 30
-    },
-    {
-      "DateStr": "2026-06-18",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 17,
-      "Campaigns": 6,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 13
-    },
-    {
-      "DateStr": "2026-06-18",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 52,
-      "Campaigns": 13,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 10
     },
     {
       "DateStr": "2026-06-18",
@@ -4385,6 +4357,86 @@
       "Pitches": 8
     },
     {
+      "DateStr": "2026-06-18",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 32,
+      "Campaigns": 7,
+      "Sales": 3,
+      "Revenue": 16000,
+      "Pitches": 30
+    },
+    {
+      "DateStr": "2026-06-18",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 52,
+      "Campaigns": 13,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 10
+    },
+    {
+      "DateStr": "2026-06-18",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 17,
+      "Campaigns": 6,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 13
+    },
+    {
+      "DateStr": "2026-06-18",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 119,
+      "Campaigns": 19,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 27
+    },
+    {
+      "DateStr": "2026-06-19",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 14,
+      "Campaigns": 5,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 8
+    },
+    {
+      "DateStr": "2026-06-19",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 74,
+      "Campaigns": 5,
+      "Sales": 13,
+      "Revenue": 81000,
+      "Pitches": 60
+    },
+    {
+      "DateStr": "2026-06-19",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 9,
+      "Campaigns": 2,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 6
+    },
+    {
+      "DateStr": "2026-06-19",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 61,
+      "Campaigns": 10,
+      "Sales": 2,
+      "Revenue": 10000,
+      "Pitches": 26
+    },
+    {
       "DateStr": "2026-06-19",
       "Month": "June'26",
       "Team": "Aces",
@@ -4403,86 +4455,6 @@
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 14
-    },
-    {
-      "DateStr": "2026-06-19",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 61,
-      "Campaigns": 10,
-      "Sales": 2,
-      "Revenue": 10000,
-      "Pitches": 26
-    },
-    {
-      "DateStr": "2026-06-19",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 14,
-      "Campaigns": 5,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 8
-    },
-    {
-      "DateStr": "2026-06-19",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 9,
-      "Campaigns": 2,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 6
-    },
-    {
-      "DateStr": "2026-06-19",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 74,
-      "Campaigns": 5,
-      "Sales": 13,
-      "Revenue": 81000,
-      "Pitches": 60
-    },
-    {
-      "DateStr": "2026-06-20",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 26,
-      "Campaigns": 15,
-      "Sales": 7,
-      "Revenue": 37000,
-      "Pitches": 50
-    },
-    {
-      "DateStr": "2026-06-20",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 11,
-      "Campaigns": 5,
-      "Sales": 2,
-      "Revenue": 11000,
-      "Pitches": 9
-    },
-    {
-      "DateStr": "2026-06-20",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 2,
-      "Campaigns": 4,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-20",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 32,
-      "Campaigns": 5,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 29
     },
     {
       "DateStr": "2026-06-20",
@@ -4505,40 +4477,50 @@
       "Pitches": 25
     },
     {
-      "DateStr": "2026-06-21",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 29,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-21",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 27,
-      "Campaigns": 0,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-21",
+      "DateStr": "2026-06-20",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 14,
-      "Campaigns": 0,
+      "Leads": 32,
+      "Campaigns": 5,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 29
+    },
+    {
+      "DateStr": "2026-06-20",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 2,
+      "Campaigns": 4,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
     },
     {
+      "DateStr": "2026-06-20",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 11,
+      "Campaigns": 5,
+      "Sales": 2,
+      "Revenue": 11000,
+      "Pitches": 9
+    },
+    {
+      "DateStr": "2026-06-20",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 26,
+      "Campaigns": 15,
+      "Sales": 7,
+      "Revenue": 37000,
+      "Pitches": 50
+    },
+    {
       "DateStr": "2026-06-21",
       "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 11,
+      "Team": "Titans",
+      "Leads": 5,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
@@ -4557,52 +4539,42 @@
     {
       "DateStr": "2026-06-21",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 5,
+      "Team": "Phoenix Nagpur",
+      "Leads": 11,
       "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-22",
+      "DateStr": "2026-06-21",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 26,
-      "Campaigns": 33,
-      "Sales": 6,
-      "Revenue": 37000,
-      "Pitches": 28
-    },
-    {
-      "DateStr": "2026-06-22",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 17,
-      "Campaigns": 10,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 6
-    },
-    {
-      "DateStr": "2026-06-22",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 23,
-      "Campaigns": 13,
+      "Team": "Nova",
+      "Leads": 14,
+      "Campaigns": 0,
       "Sales": 0,
       "Revenue": 0,
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-22",
+      "DateStr": "2026-06-21",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 45,
-      "Campaigns": 14,
-      "Sales": 3,
-      "Revenue": 16000,
-      "Pitches": 17
+      "Team": "Aces",
+      "Leads": 29,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-21",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 27,
+      "Campaigns": 0,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
     },
     {
       "DateStr": "2026-06-22",
@@ -4625,34 +4597,54 @@
       "Pitches": 19
     },
     {
-      "DateStr": "2026-06-23",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 50,
-      "Campaigns": 11,
-      "Sales": 3,
-      "Revenue": 19000,
-      "Pitches": 24
-    },
-    {
-      "DateStr": "2026-06-23",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 6,
-      "Campaigns": 6,
-      "Sales": 2,
-      "Revenue": 11000,
-      "Pitches": 13
-    },
-    {
-      "DateStr": "2026-06-23",
+      "DateStr": "2026-06-22",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 60,
+      "Leads": 45,
+      "Campaigns": 14,
+      "Sales": 3,
+      "Revenue": 16000,
+      "Pitches": 17
+    },
+    {
+      "DateStr": "2026-06-22",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 23,
       "Campaigns": 13,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 34
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-22",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 17,
+      "Campaigns": 10,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 6
+    },
+    {
+      "DateStr": "2026-06-22",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 26,
+      "Campaigns": 33,
+      "Sales": 6,
+      "Revenue": 37000,
+      "Pitches": 28
+    },
+    {
+      "DateStr": "2026-06-23",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 33,
+      "Campaigns": 16,
+      "Sales": 6,
+      "Revenue": 35000,
+      "Pitches": 40
     },
     {
       "DateStr": "2026-06-23",
@@ -4677,42 +4669,32 @@
     {
       "DateStr": "2026-06-23",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 33,
-      "Campaigns": 16,
-      "Sales": 6,
-      "Revenue": 35000,
-      "Pitches": 40
-    },
-    {
-      "DateStr": "2026-06-24",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 35,
-      "Campaigns": 14,
+      "Team": "Aces 2.0",
+      "Leads": 6,
+      "Campaigns": 6,
       "Sales": 2,
-      "Revenue": 12000,
-      "Pitches": 32
+      "Revenue": 11000,
+      "Pitches": 13
     },
     {
-      "DateStr": "2026-06-24",
+      "DateStr": "2026-06-23",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 14,
-      "Campaigns": 6,
-      "Sales": 2,
-      "Revenue": 14000,
-      "Pitches": 15
+      "Leads": 60,
+      "Campaigns": 13,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 34
     },
     {
-      "DateStr": "2026-06-24",
+      "DateStr": "2026-06-23",
       "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 9,
-      "Campaigns": 6,
-      "Sales": 4,
-      "Revenue": 22000,
-      "Pitches": 12
+      "Team": "Aces",
+      "Leads": 50,
+      "Campaigns": 11,
+      "Sales": 3,
+      "Revenue": 19000,
+      "Pitches": 24
     },
     {
       "DateStr": "2026-06-24",
@@ -4737,6 +4719,16 @@
     {
       "DateStr": "2026-06-24",
       "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 14,
+      "Campaigns": 6,
+      "Sales": 2,
+      "Revenue": 14000,
+      "Pitches": 15
+    },
+    {
+      "DateStr": "2026-06-24",
+      "Month": "June'26",
       "Team": "Phoenix Nagpur",
       "Leads": 45,
       "Campaigns": 11,
@@ -4745,34 +4737,24 @@
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-25",
+      "DateStr": "2026-06-24",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 71,
-      "Campaigns": 13,
-      "Sales": 1,
-      "Revenue": 3000,
-      "Pitches": 19
+      "Team": "SuperNova",
+      "Leads": 9,
+      "Campaigns": 6,
+      "Sales": 4,
+      "Revenue": 22000,
+      "Pitches": 12
     },
     {
-      "DateStr": "2026-06-25",
+      "DateStr": "2026-06-24",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 20,
-      "Campaigns": 5,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 7
-    },
-    {
-      "DateStr": "2026-06-25",
-      "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 74,
-      "Campaigns": 10,
+      "Team": "Titans",
+      "Leads": 35,
+      "Campaigns": 14,
       "Sales": 2,
-      "Revenue": 14000,
-      "Pitches": 20
+      "Revenue": 12000,
+      "Pitches": 32
     },
     {
       "DateStr": "2026-06-25",
@@ -4787,6 +4769,16 @@
     {
       "DateStr": "2026-06-25",
       "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 51,
+      "Campaigns": 20,
+      "Sales": 4,
+      "Revenue": 24000,
+      "Pitches": 36
+    },
+    {
+      "DateStr": "2026-06-25",
+      "Month": "June'26",
       "Team": "SuperNova",
       "Leads": 16,
       "Campaigns": 3,
@@ -4797,52 +4789,32 @@
     {
       "DateStr": "2026-06-25",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 51,
-      "Campaigns": 20,
-      "Sales": 4,
-      "Revenue": 24000,
-      "Pitches": 36
-    },
-    {
-      "DateStr": "2026-06-26",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 23,
-      "Campaigns": 5,
-      "Sales": 3,
-      "Revenue": 19000,
-      "Pitches": 0
-    },
-    {
-      "DateStr": "2026-06-26",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 61,
-      "Campaigns": 14,
-      "Sales": 2,
-      "Revenue": 13000,
-      "Pitches": 25
-    },
-    {
-      "DateStr": "2026-06-26",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 27,
-      "Campaigns": 5,
-      "Sales": 1,
-      "Revenue": 5000,
-      "Pitches": 14
-    },
-    {
-      "DateStr": "2026-06-26",
-      "Month": "June'26",
       "Team": "Nova",
-      "Leads": 34,
-      "Campaigns": 6,
-      "Sales": 3,
-      "Revenue": 19000,
-      "Pitches": 30
+      "Leads": 74,
+      "Campaigns": 10,
+      "Sales": 2,
+      "Revenue": 14000,
+      "Pitches": 20
+    },
+    {
+      "DateStr": "2026-06-25",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 20,
+      "Campaigns": 5,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 7
+    },
+    {
+      "DateStr": "2026-06-25",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 71,
+      "Campaigns": 13,
+      "Sales": 1,
+      "Revenue": 3000,
+      "Pitches": 19
     },
     {
       "DateStr": "2026-06-26",
@@ -4865,44 +4837,44 @@
       "Pitches": 8
     },
     {
-      "DateStr": "2026-06-27",
+      "DateStr": "2026-06-26",
       "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 45,
-      "Campaigns": 9,
-      "Sales": 2,
-      "Revenue": 9000,
-      "Pitches": 22
+      "Team": "Nova",
+      "Leads": 34,
+      "Campaigns": 6,
+      "Sales": 3,
+      "Revenue": 19000,
+      "Pitches": 30
     },
     {
-      "DateStr": "2026-06-27",
+      "DateStr": "2026-06-26",
       "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 27,
+      "Team": "Phoenix Nagpur",
+      "Leads": 23,
       "Campaigns": 5,
       "Sales": 3,
-      "Revenue": 20000,
+      "Revenue": 19000,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-26",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 27,
+      "Campaigns": 5,
+      "Sales": 1,
+      "Revenue": 5000,
       "Pitches": 14
     },
     {
-      "DateStr": "2026-06-27",
+      "DateStr": "2026-06-26",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 63,
-      "Campaigns": 9,
-      "Sales": 4,
-      "Revenue": 24000,
-      "Pitches": 10
-    },
-    {
-      "DateStr": "2026-06-27",
-      "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 26,
-      "Campaigns": 7,
+      "Team": "Titans",
+      "Leads": 61,
+      "Campaigns": 14,
       "Sales": 2,
-      "Revenue": 8000,
-      "Pitches": 0
+      "Revenue": 13000,
+      "Pitches": 25
     },
     {
       "DateStr": "2026-06-27",
@@ -4925,34 +4897,44 @@
       "Pitches": 31
     },
     {
-      "DateStr": "2026-06-28",
-      "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 27,
-      "Campaigns": 7,
-      "Sales": 1,
-      "Revenue": 6000,
-      "Pitches": 31
-    },
-    {
-      "DateStr": "2026-06-28",
+      "DateStr": "2026-06-27",
       "Month": "June'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 35,
-      "Campaigns": 12,
-      "Sales": 1,
-      "Revenue": 6000,
+      "Leads": 26,
+      "Campaigns": 7,
+      "Sales": 2,
+      "Revenue": 8000,
       "Pitches": 0
     },
     {
-      "DateStr": "2026-06-28",
+      "DateStr": "2026-06-27",
       "Month": "June'26",
-      "Team": "Nova",
-      "Leads": 38,
+      "Team": "Aces 2.0",
+      "Leads": 27,
       "Campaigns": 5,
       "Sales": 3,
-      "Revenue": 21000,
-      "Pitches": 28
+      "Revenue": 20000,
+      "Pitches": 14
+    },
+    {
+      "DateStr": "2026-06-27",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 45,
+      "Campaigns": 9,
+      "Sales": 2,
+      "Revenue": 9000,
+      "Pitches": 22
+    },
+    {
+      "DateStr": "2026-06-27",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 63,
+      "Campaigns": 9,
+      "Sales": 4,
+      "Revenue": 24000,
+      "Pitches": 10
     },
     {
       "DateStr": "2026-06-28",
@@ -4975,34 +4957,44 @@
       "Pitches": 8
     },
     {
-      "DateStr": "2026-06-29",
-      "Month": "June'26",
-      "Team": "Aces",
-      "Leads": 32,
-      "Campaigns": 15,
-      "Sales": 3,
-      "Revenue": 18000,
-      "Pitches": 24
-    },
-    {
-      "DateStr": "2026-06-29",
-      "Month": "June'26",
-      "Team": "Aces 2.0",
-      "Leads": 31,
-      "Campaigns": 8,
-      "Sales": 0,
-      "Revenue": 0,
-      "Pitches": 13
-    },
-    {
-      "DateStr": "2026-06-29",
+      "DateStr": "2026-06-28",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 79,
-      "Campaigns": 16,
-      "Sales": 9,
-      "Revenue": 48000,
-      "Pitches": 23
+      "Leads": 38,
+      "Campaigns": 5,
+      "Sales": 3,
+      "Revenue": 21000,
+      "Pitches": 28
+    },
+    {
+      "DateStr": "2026-06-28",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 35,
+      "Campaigns": 12,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-28",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 27,
+      "Campaigns": 7,
+      "Sales": 1,
+      "Revenue": 6000,
+      "Pitches": 31
+    },
+    {
+      "DateStr": "2026-06-29",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 116,
+      "Campaigns": 20,
+      "Sales": 3,
+      "Revenue": 15000,
+      "Pitches": 32
     },
     {
       "DateStr": "2026-06-29",
@@ -5027,42 +5019,32 @@
     {
       "DateStr": "2026-06-29",
       "Month": "June'26",
-      "Team": "Titans",
-      "Leads": 116,
-      "Campaigns": 20,
-      "Sales": 3,
-      "Revenue": 15000,
-      "Pitches": 32
+      "Team": "Aces 2.0",
+      "Leads": 31,
+      "Campaigns": 8,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 13
     },
     {
-      "DateStr": "2026-06-30",
+      "DateStr": "2026-06-29",
       "Month": "June'26",
-      "Team": "Phoenix Nagpur",
-      "Leads": 25,
-      "Campaigns": 6,
-      "Sales": 6,
-      "Revenue": 27000,
-      "Pitches": 0
+      "Team": "Aces",
+      "Leads": 32,
+      "Campaigns": 15,
+      "Sales": 3,
+      "Revenue": 18000,
+      "Pitches": 24
     },
     {
-      "DateStr": "2026-06-30",
+      "DateStr": "2026-06-29",
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 49,
-      "Campaigns": 11,
-      "Sales": 5,
-      "Revenue": 29000,
-      "Pitches": 26
-    },
-    {
-      "DateStr": "2026-06-30",
-      "Month": "June'26",
-      "Team": "SuperNova",
-      "Leads": 19,
-      "Campaigns": 2,
-      "Sales": 1,
-      "Revenue": 4000,
-      "Pitches": 9
+      "Leads": 79,
+      "Campaigns": 16,
+      "Sales": 9,
+      "Revenue": 48000,
+      "Pitches": 23
     },
     {
       "DateStr": "2026-06-30",
@@ -5087,290 +5069,380 @@
     {
       "DateStr": "2026-06-30",
       "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 49,
+      "Campaigns": 11,
+      "Sales": 5,
+      "Revenue": 29000,
+      "Pitches": 26
+    },
+    {
+      "DateStr": "2026-06-30",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 25,
+      "Campaigns": 6,
+      "Sales": 6,
+      "Revenue": 27000,
+      "Pitches": 0
+    },
+    {
+      "DateStr": "2026-06-30",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 19,
+      "Campaigns": 2,
+      "Sales": 1,
+      "Revenue": 4000,
+      "Pitches": 9
+    },
+    {
+      "DateStr": "2026-06-30",
+      "Month": "June'26",
       "Team": "Titans",
       "Leads": 94,
       "Campaigns": 18,
       "Sales": 7,
       "Revenue": 41000,
       "Pitches": 59
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "SuperNova",
+      "Leads": 3,
+      "Campaigns": 3,
+      "Sales": 0,
+      "Revenue": 0,
+      "Pitches": 8
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "Aces",
+      "Leads": 31,
+      "Campaigns": 1,
+      "Sales": 3,
+      "Revenue": 13000,
+      "Pitches": 11
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "Aces 2.0",
+      "Leads": 3,
+      "Campaigns": 0,
+      "Sales": 4,
+      "Revenue": 12000,
+      "Pitches": 21
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "Nova",
+      "Leads": 13,
+      "Campaigns": 1,
+      "Sales": 8,
+      "Revenue": 45000,
+      "Pitches": 13
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "Phoenix Nagpur",
+      "Leads": 21,
+      "Campaigns": 4,
+      "Sales": 4,
+      "Revenue": 19000,
+      "Pitches": 14
+    },
+    {
+      "DateStr": "2026-07-01",
+      "Month": "June'26",
+      "Team": "Titans",
+      "Leads": 8,
+      "Campaigns": 2,
+      "Sales": 2,
+      "Revenue": 11000,
+      "Pitches": 31
     }
   ],
   "team_monthly": [
     {
       "Month": "April'26",
       "Team": "Aces",
-      "Leads": 1065,
-      "Campaigns": 276,
-      "Sales": 45,
-      "Revenue": 212500,
-      "Pitches": 531,
-      "LPC": 3.86,
-      "AOV": 4722.0,
-      "CVR_pitch": 8.47,
+      "Leads": 1185,
+      "Campaigns": 304,
+      "Sales": 55,
+      "Revenue": 259500,
+      "Pitches": 608,
+      "LPC": 3.9,
+      "AOV": 4718.0,
+      "CVR_pitch": 9.05,
       "Target": 555000.0,
-      "Achievement_pct": 38.3
+      "Achievement_pct": 46.8
     },
     {
       "Month": "April'26",
       "Team": "Nova",
-      "Leads": 806,
-      "Campaigns": 246,
-      "Sales": 78,
-      "Revenue": 403000,
-      "Pitches": 712,
-      "LPC": 3.28,
-      "AOV": 5167.0,
-      "CVR_pitch": 10.96,
+      "Leads": 862,
+      "Campaigns": 264,
+      "Sales": 87,
+      "Revenue": 449000,
+      "Pitches": 775,
+      "LPC": 3.27,
+      "AOV": 5161.0,
+      "CVR_pitch": 11.23,
       "Target": 850000.0,
-      "Achievement_pct": 47.4
+      "Achievement_pct": 52.8
     },
     {
       "Month": "April'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 445,
-      "Campaigns": 232,
+      "Leads": 468,
+      "Campaigns": 262,
       "Sales": 45,
       "Revenue": 227000,
-      "Pitches": 418,
-      "LPC": 1.92,
+      "Pitches": 461,
+      "LPC": 1.79,
       "AOV": 5044.0,
-      "CVR_pitch": 10.77,
+      "CVR_pitch": 9.76,
       "Target": 400000.0,
       "Achievement_pct": 56.8
     },
     {
       "Month": "April'26",
       "Team": "Titans",
-      "Leads": 1063,
-      "Campaigns": 238,
-      "Sales": 49,
-      "Revenue": 277000,
-      "Pitches": 648,
-      "LPC": 4.47,
-      "AOV": 5653.0,
-      "CVR_pitch": 7.56,
+      "Leads": 1143,
+      "Campaigns": 271,
+      "Sales": 53,
+      "Revenue": 294000,
+      "Pitches": 739,
+      "LPC": 4.22,
+      "AOV": 5547.0,
+      "CVR_pitch": 7.17,
       "Target": 645000.0,
-      "Achievement_pct": 42.9
+      "Achievement_pct": 45.6
     },
     {
       "Month": "June'26",
       "Team": "Aces",
-      "Leads": 1378,
-      "Campaigns": 327,
-      "Sales": 89,
-      "Revenue": 487000,
-      "Pitches": 587,
-      "LPC": 4.21,
-      "AOV": 5472.0,
-      "CVR_pitch": 15.16,
+      "Leads": 1311,
+      "Campaigns": 312,
+      "Sales": 78,
+      "Revenue": 433000,
+      "Pitches": 551,
+      "LPC": 4.2,
+      "AOV": 5551.0,
+      "CVR_pitch": 14.16,
       "Target": 635000.0,
-      "Achievement_pct": 76.7
+      "Achievement_pct": 68.2
     },
     {
       "Month": "June'26",
       "Team": "Aces 2.0",
-      "Leads": 542,
+      "Leads": 545,
       "Campaigns": 97,
-      "Sales": 15,
-      "Revenue": 87000,
-      "Pitches": 193,
-      "LPC": 5.59,
-      "AOV": 5800.0,
-      "CVR_pitch": 7.77,
+      "Sales": 19,
+      "Revenue": 99000,
+      "Pitches": 214,
+      "LPC": 5.62,
+      "AOV": 5211.0,
+      "CVR_pitch": 8.88,
       "Target": 140000.0,
-      "Achievement_pct": 62.1
+      "Achievement_pct": 70.7
     },
     {
       "Month": "June'26",
       "Team": "Nova",
-      "Leads": 1193,
-      "Campaigns": 226,
-      "Sales": 99,
-      "Revenue": 588000,
-      "Pitches": 716,
-      "LPC": 5.28,
-      "AOV": 5939.0,
-      "CVR_pitch": 13.83,
+      "Leads": 1125,
+      "Campaigns": 219,
+      "Sales": 95,
+      "Revenue": 555000,
+      "Pitches": 651,
+      "LPC": 5.14,
+      "AOV": 5842.0,
+      "CVR_pitch": 14.59,
       "Target": 795000.0,
-      "Achievement_pct": 74.0
+      "Achievement_pct": 69.8
     },
     {
       "Month": "June'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 823,
-      "Campaigns": 249,
-      "Sales": 41,
-      "Revenue": 243000,
-      "Pitches": 292,
-      "LPC": 3.31,
-      "AOV": 5927.0,
-      "CVR_pitch": 14.04,
+      "Leads": 831,
+      "Campaigns": 246,
+      "Sales": 43,
+      "Revenue": 248000,
+      "Pitches": 258,
+      "LPC": 3.38,
+      "AOV": 5767.0,
+      "CVR_pitch": 16.67,
       "Target": 480000.0,
-      "Achievement_pct": 50.6
+      "Achievement_pct": 51.7
     },
     {
       "Month": "June'26",
       "Team": "SuperNova",
-      "Leads": 360,
-      "Campaigns": 79,
+      "Leads": 363,
+      "Campaigns": 82,
       "Sales": 26,
       "Revenue": 150000,
-      "Pitches": 142,
-      "LPC": 4.56,
+      "Pitches": 150,
+      "LPC": 4.43,
       "AOV": 5769.0,
-      "CVR_pitch": 18.31,
+      "CVR_pitch": 17.33,
       "Target": 140000.0,
       "Achievement_pct": 107.1
     },
     {
       "Month": "June'26",
       "Team": "Titans",
-      "Leads": 1223,
-      "Campaigns": 405,
-      "Sales": 95,
-      "Revenue": 535000,
-      "Pitches": 842,
+      "Leads": 1231,
+      "Campaigns": 407,
+      "Sales": 97,
+      "Revenue": 546000,
+      "Pitches": 873,
       "LPC": 3.02,
-      "AOV": 5632.0,
-      "CVR_pitch": 11.28,
+      "AOV": 5629.0,
+      "CVR_pitch": 11.11,
       "Target": 810000.0,
-      "Achievement_pct": 66.0
+      "Achievement_pct": 67.4
     },
     {
       "Month": "May'26",
       "Team": "Aces",
-      "Leads": 1509,
-      "Campaigns": 368,
-      "Sales": 99,
-      "Revenue": 516000,
-      "Pitches": 890,
-      "LPC": 4.1,
-      "AOV": 5212.0,
-      "CVR_pitch": 11.12,
+      "Leads": 1487,
+      "Campaigns": 356,
+      "Sales": 103,
+      "Revenue": 536000,
+      "Pitches": 860,
+      "LPC": 4.18,
+      "AOV": 5204.0,
+      "CVR_pitch": 11.98,
       "Target": 625000.0,
-      "Achievement_pct": 82.6
+      "Achievement_pct": 85.8
     },
     {
       "Month": "May'26",
       "Team": "Nova",
-      "Leads": 1468,
-      "Campaigns": 354,
-      "Sales": 105,
-      "Revenue": 541000,
-      "Pitches": 871,
-      "LPC": 4.15,
-      "AOV": 5152.0,
-      "CVR_pitch": 12.06,
+      "Leads": 1493,
+      "Campaigns": 344,
+      "Sales": 108,
+      "Revenue": 573000,
+      "Pitches": 886,
+      "LPC": 4.34,
+      "AOV": 5306.0,
+      "CVR_pitch": 12.19,
       "Target": 785000.0,
-      "Achievement_pct": 68.9
+      "Achievement_pct": 73.0
     },
     {
       "Month": "May'26",
       "Team": "Phoenix Nagpur",
-      "Leads": 1081,
-      "Campaigns": 335,
-      "Sales": 48,
-      "Revenue": 243000,
-      "Pitches": 550,
-      "LPC": 3.23,
-      "AOV": 5062.0,
-      "CVR_pitch": 8.73,
+      "Leads": 1071,
+      "Campaigns": 312,
+      "Sales": 50,
+      "Revenue": 257000,
+      "Pitches": 555,
+      "LPC": 3.43,
+      "AOV": 5140.0,
+      "CVR_pitch": 9.01,
       "Target": 405000.0,
-      "Achievement_pct": 60.0
+      "Achievement_pct": 63.5
     },
     {
       "Month": "May'26",
       "Team": "Titans",
-      "Leads": 1287,
-      "Campaigns": 522,
-      "Sales": 55,
-      "Revenue": 256000,
-      "Pitches": 1031,
+      "Leads": 1207,
+      "Campaigns": 489,
+      "Sales": 51,
+      "Revenue": 239000,
+      "Pitches": 940,
       "LPC": 2.47,
-      "AOV": 4655.0,
-      "CVR_pitch": 5.33,
+      "AOV": 4686.0,
+      "CVR_pitch": 5.43,
       "Target": 825000.0,
-      "Achievement_pct": 31.0
+      "Achievement_pct": 29.0
     }
   ],
   "team_total": [
     {
       "Team": "Nova",
-      "Leads": 3467,
-      "Campaigns": 826,
-      "Sales": 282,
-      "Revenue": 1532000,
-      "Pitches": 2299,
+      "Leads": 3480,
+      "Campaigns": 827,
+      "Sales": 290,
+      "Revenue": 1577000,
+      "Pitches": 2312,
       "Target": 2430000.0,
-      "Achievement_pct": 63.0,
-      "AOV": 5433.0,
-      "LPC": 4.2,
-      "CVR": 12.27
+      "Achievement_pct": 64.9,
+      "AOV": 5438.0,
+      "LPC": 4.21,
+      "CVR": 12.54
     },
     {
       "Team": "Aces",
-      "Leads": 3952,
-      "Campaigns": 971,
-      "Sales": 233,
-      "Revenue": 1215500,
-      "Pitches": 2008,
+      "Leads": 3983,
+      "Campaigns": 972,
+      "Sales": 236,
+      "Revenue": 1228500,
+      "Pitches": 2019,
       "Target": 1815000.0,
-      "Achievement_pct": 67.0,
-      "AOV": 5217.0,
-      "LPC": 4.07,
-      "CVR": 11.6
+      "Achievement_pct": 67.7,
+      "AOV": 5206.0,
+      "LPC": 4.1,
+      "CVR": 11.69
     },
     {
       "Team": "Titans",
-      "Leads": 3573,
-      "Campaigns": 1165,
-      "Sales": 199,
-      "Revenue": 1068000,
-      "Pitches": 2521,
+      "Leads": 3581,
+      "Campaigns": 1167,
+      "Sales": 201,
+      "Revenue": 1079000,
+      "Pitches": 2552,
       "Target": 2280000.0,
-      "Achievement_pct": 46.8,
-      "AOV": 5367.0,
+      "Achievement_pct": 47.3,
+      "AOV": 5368.0,
       "LPC": 3.07,
-      "CVR": 7.89
+      "CVR": 7.88
     },
     {
       "Team": "Phoenix Nagpur",
-      "Leads": 2349,
-      "Campaigns": 816,
-      "Sales": 134,
-      "Revenue": 713000,
-      "Pitches": 1260,
+      "Leads": 2370,
+      "Campaigns": 820,
+      "Sales": 138,
+      "Revenue": 732000,
+      "Pitches": 1274,
       "Target": 1285000.0,
-      "Achievement_pct": 55.5,
-      "AOV": 5321.0,
-      "LPC": 2.88,
-      "CVR": 10.63
+      "Achievement_pct": 57.0,
+      "AOV": 5304.0,
+      "LPC": 2.89,
+      "CVR": 10.83
     },
     {
       "Team": "SuperNova",
-      "Leads": 360,
-      "Campaigns": 79,
+      "Leads": 363,
+      "Campaigns": 82,
       "Sales": 26,
       "Revenue": 150000,
-      "Pitches": 142,
+      "Pitches": 150,
       "Target": 140000.0,
       "Achievement_pct": 107.1,
       "AOV": 5769.0,
-      "LPC": 4.56,
-      "CVR": 18.31
+      "LPC": 4.43,
+      "CVR": 17.33
     },
     {
       "Team": "Aces 2.0",
-      "Leads": 542,
+      "Leads": 545,
       "Campaigns": 97,
-      "Sales": 15,
-      "Revenue": 87000,
-      "Pitches": 193,
+      "Sales": 19,
+      "Revenue": 99000,
+      "Pitches": 214,
       "Target": 140000.0,
-      "Achievement_pct": 62.1,
-      "AOV": 5800.0,
-      "LPC": 5.59,
-      "CVR": 7.77
+      "Achievement_pct": 70.7,
+      "AOV": 5211.0,
+      "LPC": 5.62,
+      "CVR": 8.88
     }
   ],
   "state_revenue": [
@@ -6915,5 +6987,9 @@
     "fuzzy_match_threshold": 87,
     "unclassified_dept_leads": 5345,
     "unmatched_college_leads": 7393
+  },
+  "revenue_reconciliation": {
+    "sales_sheet_total": 5039500,
+    "note": "Business month cycles run ~3rd of a month to ~2nd of next (not calendar month); Cluster/Team Datewise dates were re-bucketed to match this cycle, reconciling exactly with All Sales Data totals."
   }
 }
